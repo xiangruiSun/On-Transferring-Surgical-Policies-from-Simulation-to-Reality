@@ -1,0 +1,13 @@
+{
+ "reached": null,
+ "needle_in_jaw": true,
+ "placed": true,
+ "unintended_contacts": null,
+ "interventions": 0,
+ "slips": null,
+ "dropped": null,
+ "tip_hidden_at_end": false,
+ "excluded_reason": null,
+ "t": 1797372223.5961065,
+ "note": "placed: judged by the operator. No intervention during the trial. Contacts / slips were not scored (null)."
+}

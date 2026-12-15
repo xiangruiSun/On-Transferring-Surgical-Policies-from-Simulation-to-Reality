@@ -1,0 +1,88 @@
+1797371177.641 [16:46:17] == automatic trial auto_1215_164617 (grasp attempt A231); data -> ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_164617
+1797371183.658   stereo frames ok (1024, 1300, 3)
+1797371183.658 
+1797371183.658 RESULT: OK - ready
+1797371188.941 [16:46:28] background snapshot + FS done; reach + grasp ...
+1797371319.910 [16:48:38] close_lift {'jaw_after_close': -0.22561107528544583, 'jaw_after_hold': -0.2293641785466287}
+1797371319.910 [16:48:39] hold {'note': '17:2x user: needle kept in the jaw for placing (no put down / release / base)', 'jaw_rad': -0.2293641785466287, 'jaw_eff': -
+1797371319.910 == status completed | abort None | contact 1mm-step 6 | touch contact None
+1797371319.910 == jaw after close -0.22561107528544583 | grasp_check True | hold {'q': -0.2293641785466287, 'eff': -0.22224439378110167, 'eff_iqr': 0.0010655591971522327}
+1797371319.910 {'trial': 'T131', 'attempt': 'A231_Prep', 'total_s': 114.5, 'perception_s': 10.3, 'fs_wall_s': 2.97, 'fs_infer_s': 2.432, 'perception_other_s': 7.3, 'approach_s': 4.6, 'wrist_s': 6.1, 'template_s': 42.4, 'hover_s': 25.1, 'descend_s': 7.3, 'close_lift_check_s': 17.3, 'hold_s': 1.4, 'status': 'completed'}
+1797371319.910 frames: ~/rl_live/sim2real_20261106/S1/F_attempts/A231_Prep/{pre_close,closed,lifted_2s}/right_rect.png
+1797371319.910 GRASPED
+1797371325.300 [server] ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_164617/s0/fs_disp.npy  3.0 s (infer 2.452 s)
+1797371325.300 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/s0_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/s0_grid_L.jpg
+1797371326.006 [16:48:46] s0 needle points (held_needle): jaw side (779,617) -> tip (749,409), 229 px
+1797371342.950 needle disparities [115.4, 115.4, 115.4, 115.4, 115.6, 115.7, 115.9, 116.1, 116.4, 116.7, 117.1, 117.5]
+1797371342.950 FIXED (demo with its own calibration): grip 117.0 deg from demo, shape rms 0.37 mm, arc new 10.3 demo 21.0 mm
+1797371342.950 tip in tool frame mm: new [5.15, 12.18, 17.04] demo fixed [13.5, 7.94, 30.56] demo old [-37.14, -9.02, 79.11]
+1797371342.950 now wrist deg [130.2, -0.3, -0.3] ins 135.7 clearance 1.2 | target: orientation error 0.5 deg, wrist deg [215.4, 6.4, -77.0] ins 141.3 margins [19.7, 51.7, 98.7, 44.6, 73.6, 3.0] | path 22 steps, min clearance -1.8
+1797371342.950 STOPPED: path clearance -1.8 < 2.5
+1797371342.950 ROTATION to the best reachable placing pose: 112.8 deg about cam axis -0.7020 -0.3876 0.5975 -> rot steps of <= 30 deg
+1797371342.950 [16:49:02] rotation needed 112.8 deg
+1797371342.951 [16:49:02] jaw would come to 1.9 mm above the pad in the next 12 deg -> lift 2.1 mm first
+1797371350.782 ECM delta mm [0.27, 0.2, -2.09] steps 5 ins eff0 -1.256
+1797371350.782 done; ins eff change -0.056
+1797371350.782 [server] ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_164617/l1a/fs_disp.npy  3.0 s (infer 2.468 s)
+1797371350.782 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/l1a_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/l1a_grid_L.jpg
+1797371351.066 [16:49:11] l1a: tip right (779,360) disparity 120.0 (ncc (nearest to the carried 119.8); FS 118.8) -> depth 84.5 mm; above the entry 15.4 mm, lateral 18.4 mm; needle 312 px long
+1797371357.836 dry-run checks passed, 5 steps
+1797371357.836 done: wrist deg [138.2, -5.6, -7.5] jaw -0.230 eff -0.211
+1797371357.836 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/r1_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/r1_grid_L.jpg
+1797371361.463 [16:49:21] r1: tip right (769,310) disparity 119.7 (fs (nearest to the carried 119.9); FS 119.7) -> depth 84.7 mm; above the entry 15.7 mm, lateral 18.6 mm; needle 311 px long
+1797371370.202 dry-run checks passed, 14 steps
+1797371370.202 done: wrist deg [165.8, -13.8, -34.2] jaw -0.230 eff -0.211
+1797371370.202 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/r2_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/r2_grid_L.jpg
+1797371373.801 [16:49:33] r2: tip right (750,195) disparity 122.2 (fs (nearest to the carried 119.5); FS 122.2) -> depth 83.0 mm; above the entry 18.5 mm, lateral 19.6 mm; needle 285 px long
+1797371380.800 dry-run checks passed, 6 steps
+1797371380.800 done: wrist deg [175.7, -13.2, -43.1] jaw -0.231 eff -0.210
+1797371380.800 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/r3_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/r3_grid_L.jpg
+1797371384.490 [16:49:44] r3: tip right (741,154) disparity 123.1 (fs (nearest to the carried 121.9); FS 123.1) -> depth 82.3 mm; above the entry 19.5 mm, lateral 20.1 mm; needle 265 px long
+1797371391.201 dry-run checks passed, 5 steps
+1797371391.201 done: wrist deg [185.3, -10.9, -51.5] jaw -0.231 eff -0.206
+1797371391.201 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/r4_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/r4_grid_L.jpg
+1797371394.847 [16:49:54] r4: tip right (736,101) disparity 125.5 (fs (nearest to the carried 122.9); FS 125.5) -> depth 80.8 mm; above the entry 21.5 mm, lateral 20.8 mm; needle 243 px long
+1797371394.847 [16:49:54] the next 12 deg would bring the tip to about (731,48)
+1797371394.847 [16:49:54] needle tip at (736,101), near the image border (now or after the next rotation) -> shift the tool +0 / -8 mm (ECM x / y)
+1797371397.092 command failed (2)
+1797371397.093 [16:49:57] shift stopped by the effort guard in its first steps (0.927), jaw 25 mm above the pad -> repeated once
+1797371407.342 ECM delta mm [0.0, -7.2, 0.0] steps 15 ins eff0 -0.449
+1797371407.342 done; ins eff change 0.332
+1797371407.342 [server] ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_164617/v5a/fs_disp.npy  2.9 s (infer 2.434 s)
+1797371407.342 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/v5a_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/v5a_grid_L.jpg
+1797371407.710 [16:50:07] v5a: tip right (741,324) disparity 125.2 (fs (nearest to the carried 126.1); FS 125.2) -> depth 81.0 mm; above the entry 18.9 mm, lateral 16.5 mm; needle 256 px long
+1797371414.365 dry-run checks passed, 5 steps
+1797371414.365 done: wrist deg [194.5, -10.9, -58.9] jaw -0.231 eff -0.205
+1797371414.365 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/r5_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/r5_grid_L.jpg
+1797371417.957 [16:50:17] r5: tip right (743,256) disparity 127.0 (fs (nearest to the carried 124.8); FS 127.0) -> depth 79.8 mm; above the entry 20.7 mm, lateral 17.3 mm; needle 226 px long
+1797371425.044 dry-run checks passed, 5 steps
+1797371425.044 done: wrist deg [203.1, -6.0, -66.2] jaw -0.231 eff -0.208
+1797371425.044 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/r6_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/r6_grid_L.jpg
+1797371428.681 [16:50:28] r6: tip right (736,213) disparity 128.4 (fs (nearest to the carried 126.6); FS 128.4) -> depth 78.9 mm; above the entry 22.0 mm, lateral 17.5 mm; needle 207 px long
+1797371435.626 dry-run checks passed, 5 steps
+1797371435.626 done: wrist deg [210.9, 0.0, -72.4] jaw -0.230 eff -0.215
+1797371435.626 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/r7_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/r7_grid_L.jpg
+1797371440.998 [16:50:40] r7: needle not seen (no needle end inside the search area) -> new snapshot
+1797371447.855 [16:50:47] tip not visible after 12.0 deg more -> turn back 12.0 deg and go on from there (17.8 deg before the planned orientation)
+1797371454.814 dry-run checks passed, 5 steps
+1797371454.814 done: wrist deg [202.9, -6.1, -65.8] jaw -0.231 eff -0.206
+1797371454.814 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/b7a_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/b7a_grid_L.jpg
+1797371458.419 [16:50:58] b7a: tip right (686,254) disparity 131.2 (fs (nearest to the carried 128.0); FS 131.2) -> depth 77.3 mm; above the entry 22.9 mm, lateral 14.5 mm; needle 193 px long
+1797371458.419 [16:50:58] rotation finished, 17.8 deg before the planned orientation
+1797371470.075 dry-run checks passed
+1797371470.075 reached in 34 steps; wrist deg [202.8, -7.2, -62.1]; jaw -0.232 eff -0.199; ins effort change -0.003; expected tip at right [378.0, 445.0] left [256.0, 447.0]
+1797371470.075 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/rc1_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/rc1_grid_L.jpg
+1797371474.731 [16:51:14] rc1: tip 13.7 mm above the entry, 0.8 mm lateral
+1797371482.980 dry-run checks passed
+1797371482.980 reached in 12 steps; wrist deg [202.8, -6.7, -63.3]; jaw -0.232 eff -0.193; ins effort change 0.011; expected tip at right [393.0, 491.0] left [280.0, 493.0]
+1797371482.980 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/c8_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/c8_grid_L.jpg
+1797371486.566 [16:51:26] c8: tip 6.6 mm above the entry, 0.6 mm lateral
+1797371493.200 dry-run checks passed
+1797371493.200 reached in 6 steps; wrist deg [202.8, -6.7, -63.5]; jaw -0.232 eff -0.189; ins effort change -0.037; expected tip at right [402.0, 517.0] left [294.0, 520.0]
+1797371493.200 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/c35_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_164617/c35_grid_L.jpg
+1797371496.841 [16:51:36] c35: tip 4.6 mm above the entry, 0.8 mm lateral
+1797371497.702 disp 109.0: Z 93.0, height above entry 4.4 mm, lateral 0.8 mm
+1797371497.702 disp 110.0: Z 92.2, height above entry 5.2 mm, lateral 0.7 mm
+1797371497.702 disp 108.0: Z 93.9, height above entry 3.6 mm, lateral 1.0 mm
+1797371497.702 [16:51:37] FINAL: tip 4.6 mm above the entry, 0.8 mm lateral -> SUCCESS (machine verdict)
+1797371497.703 [16:51:37] recorded as T08
