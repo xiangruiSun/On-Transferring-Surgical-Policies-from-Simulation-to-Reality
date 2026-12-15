@@ -1,0 +1,5 @@
+{"t": 1797365345.296606, "kind": "session_start", "resume": false, "attempt": "A199_Prep", "argv": [], "tail_hint": null, "release": false}
+{"t": 1797365356.2153533, "kind": "fs", "snap": "pre", "s": 3.33, "ok": true}
+{"t": 1797365499.553166, "kind": "stage", "stage": "grasp", "args": "grasp 99", "s": 143.34, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797365505.2811582, "kind": "stage", "stage": "snap", "args": "snap s0 --fs", "s": 5.73, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797365507.9432487, "kind": "session_end", "status": "stopped", "why": "needle not found on s0 (held_needle: NCC and FS tip disparity differ by -5.8 px; needle_detect: needle arc: 106 deg in the image, 2688 px, ellipse axes 445x557, tail confidence 0.26 -> ~/rl_live/full_run_1)", "grasped": true}

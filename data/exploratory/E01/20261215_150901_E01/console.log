@@ -1,0 +1,17 @@
+1797365345.297 [15:09:05] == automatic trial auto_1215_150905 (grasp attempt A199); data -> ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_150905
+1797365351.261   stereo frames ok (1024, 1300, 3)
+1797365351.261 
+1797365351.261 RESULT: OK - ready
+1797365356.215 [15:09:16] background snapshot + FS done; reach + grasp ...
+1797365499.553 [15:11:37] close_lift {'jaw_after_close': -0.22660246105255072, 'jaw_after_hold': -0.23021393777557575}
+1797365499.553 [15:11:39] hold {'note': '17:2x user: needle kept in the jaw for placing (no put down / release / base)', 'jaw_rad': -0.23021393777557575, 'jaw_eff': 
+1797365499.553 == status completed | abort None | contact 1mm-step 6 | touch contact None
+1797365499.553 == jaw after close -0.22660246105255072 | grasp_check True | hold {'q': -0.23028475104465468, 'eff': -0.21265436100673324, 'eff_iqr': 0.0008802445541689075}
+1797365499.553 {'trial': 'T99', 'attempt': 'A199_Prep', 'total_s': 126.8, 'perception_s': 10.3, 'fs_wall_s': 3.03, 'fs_infer_s': 2.458, 'perception_other_s': 7.3, 'approach_s': 6.5, 'wrist_s': 9.9, 'template_s': 43.2, 'hover_s': 27.3, 'descend_s': 9.4, 'close_lift_check_s': 18.7, 'hold_s': 1.5, 'status': 'completed'}
+1797365499.553 frames: ~/rl_live/sim2real_20261106/S1/F_attempts/A199_Prep/{pre_close,closed,lifted_2s}/right_rect.png
+1797365499.553 GRASPED
+1797365505.281 [server] ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_150905/s0/fs_disp.npy  3.0 s (infer 2.455 s)
+1797365505.281 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/s0_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/s0_grid_L.jpg
+1797365505.969 [15:11:45] held_needle on s0: NCC and FS tip disparity differ by -5.8 px -> needle_detect
+1797365507.943 [15:11:47] STOPPED: needle not found on s0 (held_needle: NCC and FS tip disparity differ by -5.8 px; needle_detect: needle arc: 106 deg in the image, 2688 px, ellipse axes 445x557, tail confidence 0.26 -> ~/rl_live/full_run_1)
+1797365507.943 [15:11:47] needle kept in the jaw, arm stays where it is (no automatic release); continue with:  python3 trial_auto_v3.py --resume auto_1215_150905

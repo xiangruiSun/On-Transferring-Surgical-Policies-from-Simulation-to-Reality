@@ -1,0 +1,139 @@
+{
+ "trial": {
+  "case": "20261215_151614_E01_resume3",
+  "run": "~/rl_live/full_run_1109/dev_unrecorded/auto_1215_150905",
+  "independent": false,
+  "excluded": null,
+  "config": "calib1211",
+  "occlusion": null,
+  "recording_ok": true,
+  "tip_seen": true,
+  "height_mm": 10.46,
+  "height_err_mm": 6.96,
+  "lateral_mm": 5.81,
+  "pos_err_3d_mm": 9.07,
+  "orient_err_kinematic_deg": 22.9,
+  "grip_circle_rms_mm": 0.29,
+  "needle_plane_err_fs_deg": 36.5,
+  "needle_circle_rms_fs_mm": 0.04,
+  "needle_plane_err_ncc_deg": 52.8,
+  "needle_circle_rms_ncc_mm": 0.06,
+  "grasp_machine": true,
+  "grasp_image_check": true,
+  "grasp_jaw_check": true,
+  "place_machine": false,
+  "reach_err_mm": null,
+  "reach_err_deg": null,
+  "reach_grasp_s": null,
+  "place_s": 73.0,
+  "total_s": null,
+  "policy_actions": null,
+  "scripted_steps": null,
+  "placing_moves": 5,
+  "corrective": 3,
+  "tip_seen_snaps": 6,
+  "tip_not_seen_snaps": 7,
+  "software_safety_stops": 0,
+  "stop_reasons": null,
+  "grasp_operator": null,
+  "place_operator": null,
+  "unintended_contacts": null,
+  "interventions": null,
+  "estops": null,
+  "slips": null,
+  "dropped": null,
+  "tool_moving_s": 16.5,
+  "tool_path_mm": 47.8,
+  "dvrk_faults": 0,
+  "ecm_moved": false,
+  "total_s_success": null
+ },
+ "bag": {
+  "commands_seen": {
+   "/PSM1/move_jp": 80,
+   "/PSM1/move_cp": 16
+  },
+  "recorded_s": 84.5,
+  "tool_moving_s": 16.5,
+  "tool_path_mm": 47.8,
+  "operating_state_changes": [],
+  "dvrk_messages": [
+   {
+    "t": 1797365776.97,
+    "topic": "/PSM1/warning",
+    "text": "PSM1: Clutch, arm not ready",
+    "latched_before_recording": true
+   },
+   {
+    "t": 1797365776.97,
+    "topic": "/PSM1/warning",
+    "text": "PSM1: arm not ready yet, manipulator clutch ignored",
+    "latched_before_recording": true
+   },
+   {
+    "t": 1797365776.97,
+    "topic": "/PSM1/warning",
+    "text": "PSM1: arm not ready yet, manipulator clutch ignored",
+    "latched_before_recording": true
+   }
+  ],
+  "ecm_moved": false,
+  "effort_candidates_for_video_review": [
+   {
+    "t": 1797365788.47,
+    "joint": 2,
+    "score": 65.5
+   },
+   {
+    "t": 1797365791.41,
+    "joint": 2,
+    "score": 34.0
+   },
+   {
+    "t": 1797365798.77,
+    "joint": 1,
+    "score": 72.3
+   },
+   {
+    "t": 1797365800.79,
+    "joint": 1,
+    "score": 66.6
+   },
+   {
+    "t": 1797365812.42,
+    "joint": 2,
+    "score": 70.6
+   },
+   {
+    "t": 1797365814.99,
+    "joint": 2,
+    "score": 72.6
+   },
+   {
+    "t": 1797365816.7,
+    "joint": 2,
+    "score": 70.4
+   },
+   {
+    "t": 1797365827.92,
+    "joint": 1,
+    "score": 53.5
+   },
+   {
+    "t": 1797365830.31,
+    "joint": 1,
+    "score": 28.4
+   },
+   {
+    "t": 1797365845.46,
+    "joint": 3,
+    "score": 26.6
+   },
+   {
+    "t": 1797365847.17,
+    "joint": 3,
+    "score": 21.9
+   }
+  ]
+ }
+}

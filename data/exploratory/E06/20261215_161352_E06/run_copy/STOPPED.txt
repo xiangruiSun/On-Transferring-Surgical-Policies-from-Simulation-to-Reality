@@ -1,0 +1,1 @@
+needle not seen on two snapshots (b3_again: no needle end inside the search area) -> no motion on a predicted tip (see ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_161356/b3_again_needle.png)

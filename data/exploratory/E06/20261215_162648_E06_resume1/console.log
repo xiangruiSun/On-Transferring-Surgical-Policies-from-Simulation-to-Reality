@@ -1,0 +1,28 @@
+1797370012.798 [16:26:52] == automatic trial auto_1215_161356 (grasp attempt A231); data -> ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_161356
+1797370018.406 [server] ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_161356/sr162652/fs_disp.npy  3.0 s (infer 2.45 s)
+1797370018.406 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_161356/sr162652_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_161356/sr162652_grid_L.jpg
+1797370019.051 [16:26:59] needle seen on sr162652: tip (629,557) disparity 132.0; earlier grip fit and target kept, 27.9 deg left
+1797370019.051 [16:26:59] resumed with the needle held, snapshot sr162652
+1797370019.051 [16:26:59] rotation needed 27.9 deg
+1797370025.737 dry-run checks passed, 5 steps
+1797370025.737 done: wrist deg [128.7, 32.2, -65.3] jaw -0.230 eff -0.212
+1797370025.737 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_161356/r4_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_161356/r4_grid_L.jpg
+1797370029.354 [16:27:09] r4: tip right (570,489) disparity 129.5 (fs (nearest to the carried 131.5); FS 129.5) -> depth 78.3 mm; above the entry 19.3 mm, lateral 9.2 mm; needle 216 px long
+1797370036.081 dry-run checks passed, 5 steps
+1797370036.081 done: wrist deg [131.1, 39.1, -73.5] jaw -0.230 eff -0.220
+1797370036.081 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_161356/r5_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_161356/r5_grid_L.jpg
+1797370040.511 [16:27:20] r5: tip right (470,513) disparity 140.6 (ncc (nearest to the carried 129.0); FS 149.3) -> depth 72.1 mm; above the entry 24.8 mm, lateral 7.6 mm; needle 96 px long
+1797370046.813 dry-run checks passed, 3 steps
+1797370046.813 done: wrist deg [131.7, 41.0, -75.4] jaw -0.229 eff -0.223
+1797370046.813 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_161356/r6_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_161356/r6_grid_L.jpg
+1797370051.151 [16:27:31] r6: tip right (468,525) disparity 147.5 (fs (nearest to the carried 140.0); FS 147.5) -> depth 68.7 mm; above the entry 27.9 mm, lateral 8.8 mm; needle 95 px long
+1797370051.151 [16:27:31] rotation finished, 0.0 deg before the planned orientation
+1797370062.126 dry-run checks passed
+1797370062.126 reached in 31 steps; wrist deg [130.9, 40.9, -76.2]; jaw -0.229 eff -0.224; ins effort change 0.008; expected tip at right [378.0, 445.0] left [256.0, 447.0]
+1797370062.126 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_161356/rc1_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_161356/rc1_grid_L.jpg
+1797370066.582 [16:27:46] rc1: tip 14.7 mm above the entry, 0.4 mm lateral
+1797370073.246 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+1797370073.246 rig.Guard: insertion effort change 0.312 at step 13/14
+1797370073.246 guard stop -> see log
+1797370073.246 [16:27:53] STOPPED: stage 'down' to 8.0 mm stopped
+1797370073.246 [16:27:53] needle kept in the jaw, arm stays where it is (no automatic release); continue with:  python3 trial_auto_v43.py --resume auto_1215_161356

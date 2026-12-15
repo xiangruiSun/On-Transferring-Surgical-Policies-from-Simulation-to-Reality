@@ -1,0 +1,46 @@
+{"t": 1797365345.296606, "kind": "session_start", "resume": false, "attempt": "A199_Prep", "argv": [], "tail_hint": null, "release": false}
+{"t": 1797365356.2153533, "kind": "fs", "snap": "pre", "s": 3.33, "ok": true}
+{"t": 1797365499.553166, "kind": "stage", "stage": "grasp", "args": "grasp 99", "s": 143.34, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797365505.2811582, "kind": "stage", "stage": "snap", "args": "snap s0 --fs", "s": 5.73, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797365507.9432487, "kind": "session_end", "status": "stopped", "why": "needle not found on s0 (held_needle: NCC and FS tip disparity differ by -5.8 px; needle_detect: needle arc: 106 deg in the image, 2688 px, ellipse axes 445x557, tail confidence 0.26 -> ~/rl_live/full_run_1)", "grasped": true}
+{"t": 1797365539.2027392, "kind": "session_start", "resume": true, "attempt": null, "argv": ["--resume", "auto_1215_150905"], "tail_hint": null, "release": false}
+{"t": 1797365544.9942844, "kind": "stage", "stage": "snap", "args": "snap sr151219 --fs", "s": 5.79, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797365547.5735562, "kind": "detect", "snap": "sr151219", "src": "needle_detect", "why": "NCC and FS tip disparity differ by -7.0 px", "tipR": [1066.7, 565.3], "disp": 112.33168007088611, "disp_ncc": 112.33168007088611, "disp_fs": 119.32355601600766, "len_px": 446.54339066885683}
+{"t": 1797365564.1438491, "kind": "stage", "stage": "needle", "args": "needle sr151219 886,875 868,839 855,800 851,760 854,720 867,682 888,647 916,618 950,595 987,579 1026,569 1067,565", "s": 16.57, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797365572.4768367, "kind": "stage", "stage": "rot", "args": "rot r1 35.0 1067,565 1026,569 85.5 sr151219", "s": 8.33, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797365575.7542887, "kind": "fs", "snap": "r1", "s": 3.28, "ok": true}
+{"t": 1797365580.9898512, "kind": "fs", "snap": "r1_again", "s": 3.3, "ok": true}
+{"t": 1797365580.9899426, "kind": "corrective", "what": "retake_snapshot", "snap": "r1_again"}
+{"t": 1797365581.3036907, "kind": "session_end", "status": "stopped", "why": "needle not seen on two snapshots (r1_again: NCC and FS tip disparity differ by 13.2 px) -> no motion on a predicted tip (see ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_150905/r1_again_needle.png)", "grasped": true}
+{"t": 1797365690.680224, "kind": "session_start", "resume": true, "attempt": null, "argv": ["--resume", "auto_1215_150905"], "tail_hint": null, "release": false}
+{"t": 1797365696.1815355, "kind": "stage", "stage": "snap", "args": "snap sr151450 --fs", "s": 5.5, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797365699.0112097, "kind": "detect", "snap": "sr151450", "src": "fixed_transform", "why": "needle_detect line on sr151450 is not the held needle (starts 250 px from the jaw, 377 px long)", "turned_deg": 34.28226774622748}
+{"t": 1797365699.0112703, "kind": "session_end", "status": "stopped", "why": "needle_detect line on sr151450 is not the held needle (starts 250 px from the jaw, 377 px long)", "grasped": true}
+{"t": 1797365778.279402, "kind": "session_start", "resume": true, "attempt": null, "argv": ["--resume", "auto_1215_150905"], "tail_hint": null, "release": false}
+{"t": 1797365783.6046019, "kind": "stage", "stage": "snap", "args": "snap sr151618 --fs", "s": 5.33, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797365784.20719, "kind": "detect", "snap": "sr151618", "src": "seen, earlier grip fit kept", "tipR": [995.0, 537.0], "disp": 121.2626781514378, "disp_ncc": 135.10105638416113, "disp_fs": 121.2626781514378}
+{"t": 1797365793.3118174, "kind": "stage", "stage": "rot", "args": "rot r2 35.0 995,537 951,534 83.6 sr151618", "s": 9.1, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797365796.5160215, "kind": "fs", "snap": "r2", "s": 3.2, "ok": true}
+{"t": 1797365796.8055012, "kind": "detect", "snap": "r2", "src": "adjudicated", "why": "NCC and FS tip disparity differ by 15.5 px", "tipR": [882.0, 581.0], "disp": 123.63723115775147, "disp_ncc": 139.1291034193268, "disp_fs": 123.63723115775147, "turned_deg": null, "height_mm": 15.51541477962154, "lateral_mm": 23.13247370730168}
+{"t": 1797365796.8099387, "kind": "corrective", "what": "min_rotation_stop", "step_deg": 1.205306075626737, "feasible_deg": 1.0, "left_deg": 1.205306075626737}
+{"t": 1797365796.8101058, "kind": "corrective", "what": "lateral_approach_step", "mm": [7.383914669444713, 2.2893273394443674, 0.24139139851148528], "lateral_mm": 23.13247370730168}
+{"t": 1797365807.1188388, "kind": "stage", "stage": "shift", "args": "shift t0 7.38 2.29 0.24", "s": 10.31, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797365807.433881, "kind": "detect", "snap": "t0", "src": "adjudicated", "why": "NCC and FS tip disparity differ by 16.0 px", "tipR": [703.0, 544.0], "disp": 123.01567994169677, "disp_ncc": 139.06052165013008, "disp_fs": 123.01567994169677, "turned_deg": null, "height_mm": 15.062125825614153, "lateral_mm": 15.099056087602879}
+{"t": 1797365818.6629086, "kind": "stage", "stage": "down", "args": "down rc1 15.0 703,544 580,546", "s": 11.23, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797365821.9836795, "kind": "fs", "snap": "rc1", "s": 3.32, "ok": true}
+{"t": 1797365823.4125023, "kind": "detect", "snap": "rc1", "src": "adjudicated", "tipR": [328.0, 455.0], "disp": 124.31196664341013, "disp_ncc": 139.1031167635535, "disp_fs": 124.31196664341013}
+{"t": 1797365823.4126089, "kind": "place_height", "h_cmd": 15.0, "height_mm": 15.8998296085456, "lateral_mm": 2.203357545425066, "predicted": false}
+{"t": 1797365832.15626, "kind": "stage", "stage": "down", "args": "down c8 8.0 328,455 204,457", "s": 8.74, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797365835.4428704, "kind": "fs", "snap": "c8", "s": 3.29, "ok": true}
+{"t": 1797365840.9420283, "kind": "fs", "snap": "c8_again", "s": 3.3, "ok": true}
+{"t": 1797365840.9421163, "kind": "corrective", "what": "retake_snapshot", "snap": "c8_again"}
+{"t": 1797365841.265661, "kind": "detect", "snap": "c8", "src": "adjudicated", "tipR": [409.0, 500.0], "disp": 114.30620193039039, "disp_ncc": 129.3662589303345, "disp_fs": 114.30620193039039}
+{"t": 1797365841.2657626, "kind": "place_height", "h_cmd": 8.0, "height_mm": 8.725527339498091, "lateral_mm": 1.056396800244959, "predicted": false}
+{"t": 1797365849.127758, "kind": "stage", "stage": "down", "args": "down c35 3.5 409,500 295,502", "s": 7.86, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797365852.422437, "kind": "fs", "snap": "c35", "s": 3.29, "ok": true}
+{"t": 1797365858.5346205, "kind": "fs", "snap": "c35_again", "s": 3.28, "ok": true}
+{"t": 1797365858.534689, "kind": "corrective", "what": "retake_snapshot", "snap": "c35_again"}
+{"t": 1797365858.9210613, "kind": "detect", "snap": "c35", "src": "seen", "tipR": [292.0, 556.0], "disp": 118.02155390220655, "disp_ncc": 118.02155390220655, "disp_fs": 119.7726006089681}
+{"t": 1797365858.92117, "kind": "place_height", "h_cmd": 3.5, "height_mm": 10.464663450704814, "lateral_mm": 5.805200265029705, "predicted": false}
+{"t": 1797365859.7029169, "kind": "stage", "stage": "metric", "args": "metric 292,556 174,558", "s": 0.78, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797365859.7033322, "kind": "session_end", "status": "finished", "success": false, "verdict": "FAIL", "height_mm": 10.464663450704814, "lateral_mm": 5.805200265029705, "predicted": false}

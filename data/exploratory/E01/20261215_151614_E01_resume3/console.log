@@ -1,0 +1,40 @@
+1797365778.279 [15:16:18] == automatic trial auto_1215_150905 (grasp attempt A200); data -> ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_150905
+1797365783.605 [server] ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_150905/sr151618/fs_disp.npy  2.9 s (infer 2.438 s)
+1797365783.605 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/sr151618_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/sr151618_grid_L.jpg
+1797365784.207 [15:16:24] needle seen, NCC / FS tip disparities disagree (135.1 / 121.3); tip disparity expected from the last seen tip 118.2 -> using 121.3
+1797365784.207 [15:16:24] needle seen on sr151618: tip (995,537) disparity 121.3; earlier grip fit and target kept, 36.2 deg left
+1797365784.207 [15:16:24] resumed with the needle held, snapshot sr151618
+1797365784.207 [15:16:24] rotation needed 36.2 deg
+1797365793.312 dry-run checks passed, 21 steps
+1797365793.312 done: wrist deg [130.6, 28.5, -75.4] jaw -0.229 eff -0.223
+1797365793.312 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/r2_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/r2_grid_L.jpg
+1797365796.805 [15:16:36] r2: NCC / FS tip disparities disagree (139.1 / 123.6); previous tip disparity 121.3 -> using 123.6
+1797365796.806 [15:16:36] r2: tip right (882,581) disparity 123.6 (fs centre-line fit, chosen by tip-depth continuity (previous 121.3); FS 123.6) -> depth 82.0 mm; above the entry 15.5 mm, lateral 23.1 mm; needle 369 px long
+1797365796.810 [15:16:36] feasible rotation 1.0 deg < 3 -> no more rotation (1.2 deg before the planned orientation)
+1797365796.810 [15:16:36] tip 23.1 mm beside the entry -> move the tool [7.4, 2.3, 0.2] mm (ECM) toward it
+1797365807.119 ECM delta mm [7.38, 2.29, 0.24] steps 16 ins eff0 -0.247
+1797365807.119 done; ins eff change 0.138
+1797365807.119 [server] ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_150905/t0/fs_disp.npy  2.9 s (infer 2.423 s)
+1797365807.119 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/t0_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/t0_grid_L.jpg
+1797365807.434 [15:16:47] needle seen, NCC / FS tip disparities disagree (139.1 / 123.0); tip disparity expected from the last seen tip 123.6 -> using 123.0
+1797365807.434 [15:16:47] t0: tip right (703,544) disparity 123.0 (fs centre-line fit, chosen as the one nearer to the tip disparity expected from the last seen tip (123.6); FS 123.0) -> depth 82.4 mm; above the entry 15.1 mm, lateral 15.1 mm; needle 351 px long
+1797365818.663 dry-run checks passed
+1797365818.663 reached in 31 steps; wrist deg [129.7, 37.5, -76.6]; jaw -0.231 eff -0.201; ins effort change -0.025; expected tip at right [378.0, 445.0] left [256.0, 447.0]
+1797365818.663 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/rc1_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/rc1_grid_L.jpg
+1797365823.412 [15:17:03] rc1: NCC / FS tip disparities disagree (139.1 / 124.3); previous tip disparity 123.0 -> using 124.3
+1797365823.413 [15:17:03] rc1: tip 15.9 mm above the entry, 2.2 mm lateral
+1797365832.156 dry-run checks passed
+1797365832.156 reached in 17 steps; wrist deg [129.7, 35.3, -76.6]; jaw -0.231 eff -0.203; ins effort change 0.000; expected tip at right [393.0, 491.0] left [280.0, 493.0]
+1797365832.156 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/c8_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/c8_grid_L.jpg
+1797365836.332 [15:17:16] c8: needle not seen (no needle-like thin structure attached to the instrument) -> new snapshot
+1797365841.265 [15:17:21] needle seen, NCC / FS tip disparities disagree (129.4 / 114.3); tip disparity expected from the last seen tip 113.0 -> using 114.3
+1797365841.266 [15:17:21] c8: tip 8.7 mm above the entry, 1.1 mm lateral
+1797365849.128 dry-run checks passed
+1797365849.128 reached in 11 steps; wrist deg [129.6, 34.8, -76.5]; jaw -0.231 eff -0.205; ins effort change -0.022; expected tip at right [402.0, 517.0] left [294.0, 520.0]
+1797365849.128 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/c35_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/c35_grid_L.jpg
+1797365853.294 [15:17:33] c35: needle not seen (no needle-like thin structure attached to the instrument) -> new snapshot
+1797365858.921 [15:17:38] c35: tip 10.5 mm above the entry, 5.8 mm lateral
+1797365859.703 disp 118.0: Z 85.9, height above entry 10.4 mm, lateral 5.8 mm
+1797365859.703 disp 119.0: Z 85.2, height above entry 11.2 mm, lateral 5.9 mm
+1797365859.703 disp 117.0: Z 86.6, height above entry 9.7 mm, lateral 5.8 mm
+1797365859.703 [15:17:39] FINAL: tip 10.5 mm above the entry, 5.8 mm lateral -> NOT a success (machine verdict)

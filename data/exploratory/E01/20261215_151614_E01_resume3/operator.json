@@ -1,0 +1,13 @@
+{
+ "reached": null,
+ "needle_in_jaw": true,
+ "placed": true,
+ "unintended_contacts": null,
+ "interventions": null,
+ "slips": null,
+ "dropped": null,
+ "tip_hidden_at_end": null,
+ "excluded_reason": null,
+ "t": 1797367459.1335638,
+ "note": "user verdict in chat 2026-12-15 (all trials so far are successes). Script verdict was FAIL (10.5 / 5.8 mm) but its tip detection took the middle of the needle arc. Contacts / slips not stated."
+}

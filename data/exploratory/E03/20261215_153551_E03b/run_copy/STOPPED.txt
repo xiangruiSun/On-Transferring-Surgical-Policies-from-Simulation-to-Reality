@@ -1,0 +1,1 @@
+after the move to 15.0 mm the tip is 25.0 mm above / 28.7 mm beside the entry (tolerance +-4.5 / 4.0)

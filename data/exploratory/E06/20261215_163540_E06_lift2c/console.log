@@ -1,0 +1,7 @@
+1797370543.545 $ python3 ~/rl_live/full_run_1109/tools/v3/cp_step_v3.py -0.68 1.13 -5.00
+1797370547.162 ECM delta mm [-0.68, 1.13, -5.0] steps 11 ins eff0 -0.930
+1797370547.162 done; ins eff change -0.343
+1797370547.162 $ python3 ~/rl_live/sim2real_20261106/S1/code/r6_local/r6_snap.py ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_161356/up2 >/dev/null 2>&1
+1797370549.065 $ timeout 240 bash ~/rl_live/full_run_1109/tools/fs_server/remote_fs_fast.sh ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_161356/up2
+1797370552.391 [server] ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_161356/up2/fs_disp.npy  3.0 s (infer 2.434 s)
+1797370552.571 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_161356/up2_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_161356/up2_grid_L.jpg

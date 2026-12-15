@@ -76,7 +76,7 @@ tip to 15 / 8 / 3.5 mm above the entry sticker -> machine verdict. The needle st
 | `full_run/tools/engage_sweep.py` | engages the instrument disks by a wrist sweep when dVRK skipped the engage (tool tip outside the cannula at start-up) |
 | `full_run/tools/rec_video.py`, `demo_driver.sh` | endoscope video recorder and the recorded-demo wrapper |
 | `full_run/tools/rec/` | [trial recorder](full_run/tools/rec/README.md): stereo video, robot data, operator marks; metrics with confidence intervals |
-| `data/` | [recorded full trials](data/README.md) E07 and E08: original stereo video, ROS 2 bag, events, results (Git LFS) |
+| `data/` | [recorded full trials](data/README.md) E07 and E08: original stereo video, ROS 2 bag, events, results (Git LFS); [exploratory trials](data/exploratory/README.md) without video |
 | `full_run/tools/e2e_report.py` | per-trial report used by the recorder (time, actions, corrections, perception, calibration) |
 | `S1/A_check/collect_roll.py`, `fit_roll_1110pm3.py` | roll-model data collection and fit, to be redone after every calibration |
 | `S1/C_r6cal/r6_calib.py`, `run_phase.sh`, `scene_inputs.json` | calibration phases (manifest / probe / grid / fit) and the scene inputs of the last calibration |

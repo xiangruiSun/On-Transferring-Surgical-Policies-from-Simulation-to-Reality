@@ -1,0 +1,15 @@
+{
+ "normal": [
+  0.1277724594019451,
+  0.09606706990961994,
+  -0.9871399681389454
+ ],
+ "d": 0.09628279200282804,
+ "n_points": 19189,
+ "inlier_frac": 0.515902675090738,
+ "max_resid_mm": 0.3172485576117369,
+ "rms_mm": 0.16306124152922785,
+ "margin_mm": 2.0,
+ "base_tip_height_mm": 16.606414240814576,
+ "source": "FS plane (/tmp/claude-313764764/s/339333616961/scratchpad/g5, phantom moved after calibration) mapped with calibration_tcp.json (pin-corrected); shifted margin_mm toward free space; code/pad_from_snap_1109.py"
+}

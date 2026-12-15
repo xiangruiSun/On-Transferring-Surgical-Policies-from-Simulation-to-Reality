@@ -1,0 +1,13 @@
+{
+ "reached": null,
+ "needle_in_jaw": true,
+ "placed": false,
+ "unintended_contacts": null,
+ "interventions": null,
+ "slips": null,
+ "dropped": null,
+ "tip_hidden_at_end": null,
+ "excluded_reason": null,
+ "t": 1797367335.2151258,
+ "note": "entered by the assistant: automatic placing stopped at +15 mm (thread taken for the tip); grasp held (implied by the user's OK on the later placing). Contacts / slips not stated."
+}

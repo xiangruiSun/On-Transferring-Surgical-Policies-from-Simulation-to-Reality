@@ -1,0 +1,1 @@
+needle not found on s0 (held_needle: NCC and FS tip disparity differ by -5.8 px; needle_detect: needle arc: 106 deg in the image, 2688 px, ellipse axes 445x557, tail confidence 0.26 -> ~/rl_live/full_run_1)

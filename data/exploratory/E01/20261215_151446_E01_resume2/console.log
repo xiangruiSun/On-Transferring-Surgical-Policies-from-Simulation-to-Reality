@@ -1,0 +1,6 @@
+1797365690.680 [15:14:50] == automatic trial auto_1215_150905 (grasp attempt A200); data -> ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_150905
+1797365696.182 [server] ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_150905/sr151450/fs_disp.npy  3.0 s (infer 2.478 s)
+1797365696.182 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/sr151450_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/sr151450_grid_L.jpg
+1797365696.785 [15:14:56] held_needle on sr151450: NCC and FS tip disparity differ by 13.5 px -> needle_detect
+1797365699.011 [15:14:59] STOPPED: needle_detect line on sr151450 is not the held needle (starts 250 px from the jaw, 377 px long)
+1797365699.011 [15:14:59] needle kept in the jaw, arm stays where it is (no automatic release); continue with:  python3 trial_auto_v3.py --resume auto_1215_150905

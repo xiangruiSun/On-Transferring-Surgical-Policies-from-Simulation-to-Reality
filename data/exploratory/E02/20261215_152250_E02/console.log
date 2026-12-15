@@ -1,0 +1,47 @@
+1797366174.174 [15:22:54] == automatic trial auto_1215_152254 (grasp attempt A200); data -> ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_152254
+1797366180.218 
+1797366180.233 RESULT: NOT READY:
+1797366180.233   - arm is not at the base -> code/recover_to_base.py (set out=) after looking at the robot
+1797366180.233 [15:23:00] arm not at the base -> recover_to_base (jaw assumed empty)
+1797366191.621 tip above pad (incl margin) 13.1 mm
+1797366191.621 at base: 0.000 mm, commands 13
+1797366191.621 
+1797366203.636 [15:23:23] background snapshot + FS done; reach + grasp ...
+1797366304.069 [15:25:02] close_lift {'jaw_after_close': -0.22320342413676247, 'jaw_after_hold': -0.22610676816899827}
+1797366304.069 [15:25:03] hold {'note': '17:2x user: needle kept in the jaw for placing (no put down / release / base)', 'jaw_rad': -0.22610676816899827, 'jaw_eff': 
+1797366304.069 == status completed | abort None | contact 1mm-step 7 | touch contact None
+1797366304.069 == jaw after close -0.22320342413676247 | grasp_check True | hold {'q': -0.22610676816899827, 'eff': -0.25712987532264553, 'eff_iqr': 0.0006949299111860818}
+1797366304.069 {'trial': 'T100', 'attempt': 'A200_Prep', 'total_s': 83.5, 'perception_s': 9.6, 'fs_wall_s': 2.98, 'fs_infer_s': 2.473, 'perception_other_s': 6.6, 'approach_s': 5.1, 'wrist_s': 9.1, 'template_s': 5.5, 'hover_s': 24.7, 'descend_s': 9.9, 'close_lift_check_s': 18.1, 'hold_s': 1.4, 'status': 'completed'}
+1797366304.069 frames: ~/rl_live/sim2real_20261106/S1/F_attempts/A200_Prep/{pre_close,closed,lifted_2s}/right_rect.png
+1797366304.069 GRASPED
+1797366309.644 [server] ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_152254/s0/fs_disp.npy  3.0 s (infer 2.481 s)
+1797366309.644 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_152254/s0_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_152254/s0_grid_L.jpg
+1797366310.324 [15:25:10] s0 needle points (held_needle): jaw side (1051,501) -> tip (1007,354), 156 px
+1797366328.820 needle disparities [116.0, 116.3, 116.5, 116.7, 116.9, 117.1, 117.3, 117.5, 117.7, 117.9, 118.1, 118.2]
+1797366328.820 FIXED (demo with its own calibration): grip 85.3 deg from demo, shape rms 0.12 mm, arc new 7.0 demo 21.0 mm
+1797366328.820 tip in tool frame mm: new [-7.63, 0.53, 14.74] demo fixed [13.5, 7.94, 30.56] demo old [-37.14, -9.02, 79.11]
+1797366328.820 now wrist deg [21.4, -2.8, 1.9] ins 132.4 clearance 2.8 | target: orientation error 4.6 deg, wrist deg [148.4, -34.3, -77.0] ins 151.8 margins [18.5, 48.5, 88.2, 111.6, 45.7, 3.0] | path 32 steps, min clearance -0.8
+1797366328.820 STOPPED: path clearance -0.8 < 2.5
+1797366328.820 ROTATION to the best reachable placing pose: 113.3 deg about cam axis -0.9129 0.2426 0.3283 -> rot steps of <= 30 deg
+1797366328.821 [15:25:28] rotation needed 113.3 deg
+1797366328.822 [15:25:28] jaw would come to 0.6 mm above the pad in the next 35 deg -> lift 3.4 mm first
+1797366337.379 ECM delta mm [0.44, 0.33, -3.38] steps 7 ins eff0 -1.290
+1797366337.379 done; ins eff change -0.025
+1797366337.379 [server] ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_152254/l1a/fs_disp.npy  3.0 s (infer 2.441 s)
+1797366337.379 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_152254/l1a_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_152254/l1a_grid_L.jpg
+1797366337.673 [15:25:37] l1a: tip right (920,302) disparity 136.4 (ncc centre-line fit; FS 135.8) -> depth 74.3 mm; above the entry 25.8 mm, lateral 22.6 mm; needle 280 px long
+1797366347.616 dry-run checks passed, 15 steps
+1797366347.616 done: wrist deg [47.1, -31.0, -6.0] jaw -0.229 eff -0.229
+1797366347.616 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_152254/r1_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_152254/r1_grid_L.jpg
+1797366351.197 [15:25:51] needle seen, NCC / FS tip disparities disagree (136.0 / 141.1); tip disparity expected from the last seen tip 136.3 -> using 136.0
+1797366351.198 [15:25:51] r1: tip right (854,285) disparity 136.0 (ncc centre-line fit, chosen as the one nearer to the tip disparity expected from the last seen tip (136.3); FS 141.1) -> depth 74.5 mm; above the entry 25.6 mm, lateral 20.2 mm; needle 320 px long
+1797366362.109 dry-run checks passed, 21 steps
+1797366362.109 done: wrist deg [87.3, -50.4, -31.6] jaw -0.230 eff -0.211
+1797366362.109 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_152254/r2_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_152254/r2_grid_L.jpg
+1797366365.713 [15:26:05] r2: tip right (801,199) disparity 144.7 (ncc centre-line fit; FS 146.0) -> depth 70.0 mm; above the entry 30.4 mm, lateral 17.9 mm; needle 250 px long
+1797366377.002 dry-run checks passed, 26 steps
+1797366377.002 done: wrist deg [138.0, -47.6, -67.9] jaw -0.230 eff -0.215
+1797366377.002 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_152254/r3_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_152254/r3_grid_L.jpg
+1797366381.046 [15:26:21] r3: needle not seen (no needle-like thin structure attached to the instrument) -> new snapshot
+1797366387.070 [15:26:27] STOPPED: needle not seen on two snapshots (r3_again: no needle-like thin structure attached to the instrument) -> no motion on a predicted tip (see ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_152254/r3_again_needle.png)
+1797366387.070 [15:26:27] needle kept in the jaw, arm stays where it is (no automatic release); continue with:  python3 trial_auto_v3.py --resume auto_1215_152254

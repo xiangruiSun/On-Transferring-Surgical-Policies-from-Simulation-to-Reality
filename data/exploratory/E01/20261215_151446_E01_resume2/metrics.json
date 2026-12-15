@@ -1,0 +1,71 @@
+{
+ "trial": {
+  "case": "20261215_151446_E01_resume2",
+  "run": "~/rl_live/full_run_1109/dev_unrecorded/auto_1215_150905",
+  "independent": false,
+  "excluded": null,
+  "config": "calib1211",
+  "occlusion": null,
+  "recording_ok": true,
+  "grasp_machine": true,
+  "grasp_image_check": true,
+  "grasp_jaw_check": true,
+  "place_machine": false,
+  "reach_err_mm": null,
+  "reach_err_deg": null,
+  "reach_grasp_s": null,
+  "place_s": 5.5,
+  "total_s": null,
+  "policy_actions": null,
+  "scripted_steps": null,
+  "placing_moves": 0,
+  "corrective": 0,
+  "tip_seen_snaps": 6,
+  "tip_not_seen_snaps": 7,
+  "software_safety_stops": 1,
+  "stop_reasons": [
+   "needle_detect line on sr151450 is not the held needle (starts 250 px from the jaw, 377 px long)"
+  ],
+  "grasp_operator": null,
+  "place_operator": null,
+  "unintended_contacts": null,
+  "interventions": null,
+  "estops": null,
+  "slips": null,
+  "dropped": null,
+  "tool_moving_s": 0.0,
+  "tool_path_mm": 0.0,
+  "dvrk_faults": 0,
+  "ecm_moved": false,
+  "total_s_success": null
+ },
+ "bag": {
+  "commands_seen": {},
+  "recorded_s": 11.4,
+  "tool_moving_s": 0.0,
+  "tool_path_mm": 0.0,
+  "operating_state_changes": [],
+  "dvrk_messages": [
+   {
+    "t": 1797365689.18,
+    "topic": "/PSM1/warning",
+    "text": "PSM1: Clutch, arm not ready",
+    "latched_before_recording": true
+   },
+   {
+    "t": 1797365689.18,
+    "topic": "/PSM1/warning",
+    "text": "PSM1: arm not ready yet, manipulator clutch ignored",
+    "latched_before_recording": true
+   },
+   {
+    "t": 1797365689.18,
+    "topic": "/PSM1/warning",
+    "text": "PSM1: arm not ready yet, manipulator clutch ignored",
+    "latched_before_recording": true
+   }
+  ],
+  "ecm_moved": false,
+  "effort_candidates_for_video_review": []
+ }
+}

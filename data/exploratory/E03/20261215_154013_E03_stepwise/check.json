@@ -1,0 +1,32 @@
+{
+ "left": {
+  "frames_listed": 1828,
+  "frames_in_mp4": 1828,
+  "duration_s": 60.96,
+  "mean_fps": 29.97,
+  "max_gap_s": 0.033,
+  "gaps_over_0p2s": 0,
+  "queue_dropped": 0,
+  "mb": 288.7,
+  "error": null
+ },
+ "right": {
+  "frames_listed": 1827,
+  "frames_in_mp4": 1827,
+  "duration_s": 60.93,
+  "mean_fps": 29.97,
+  "max_gap_s": 0.034,
+  "gaps_over_0p2s": 0,
+  "queue_dropped": 0,
+  "mb": 280.8,
+  "error": null
+ },
+ "pairing_ms": {
+  "median": 8.7,
+  "p95": 8.8,
+  "max": 8.9,
+  "within_one_frame": 1.0
+ },
+ "bag_mb": 25.2,
+ "problems": []
+}

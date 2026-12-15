@@ -1,0 +1,150 @@
+{
+ "trial": {
+  "case": "20261215_150901_E01",
+  "run": "~/rl_live/full_run_1109/dev_unrecorded/auto_1215_150905",
+  "independent": true,
+  "excluded": null,
+  "config": "calib1211",
+  "occlusion": null,
+  "recording_ok": true,
+  "grasp_machine": true,
+  "grasp_image_check": true,
+  "grasp_jaw_check": true,
+  "place_machine": false,
+  "reach_err_mm": 3.7,
+  "reach_err_deg": 13.3,
+  "reach_grasp_s": 126.8,
+  "place_s": 9.1,
+  "total_s": 135.9,
+  "policy_actions": 29,
+  "scripted_steps": 94,
+  "placing_moves": 0,
+  "corrective": 2,
+  "tip_seen_snaps": 6,
+  "tip_not_seen_snaps": 7,
+  "software_safety_stops": 1,
+  "stop_reasons": [
+   "needle not found on s0 (held_needle: NCC and FS tip disparity differ by -5.8 px; needle_detect: needle arc: 106 deg in the image, 2688 px, ellipse axes 445x557, tail confidence 0.26 -> ~/rl_live/full_run_1)"
+  ],
+  "grasp_operator": null,
+  "place_operator": null,
+  "unintended_contacts": null,
+  "interventions": null,
+  "estops": null,
+  "slips": null,
+  "dropped": null,
+  "tool_moving_s": 28.2,
+  "tool_path_mm": 100.5,
+  "dvrk_faults": 0,
+  "ecm_moved": false,
+  "total_s_success": null
+ },
+ "bag": {
+  "commands_seen": {
+   "/PSM1/jaw/move_jp": 43,
+   "/PSM1/move_cp": 121
+  },
+  "recorded_s": 166.2,
+  "tool_moving_s": 28.2,
+  "tool_path_mm": 100.5,
+  "operating_state_changes": [],
+  "dvrk_messages": [
+   {
+    "t": 1797365343.74,
+    "topic": "/PSM1/warning",
+    "text": "PSM1: Clutch, arm not ready",
+    "latched_before_recording": true
+   },
+   {
+    "t": 1797365343.74,
+    "topic": "/PSM1/warning",
+    "text": "PSM1: arm not ready yet, manipulator clutch ignored",
+    "latched_before_recording": true
+   },
+   {
+    "t": 1797365343.74,
+    "topic": "/PSM1/warning",
+    "text": "PSM1: arm not ready yet, manipulator clutch ignored",
+    "latched_before_recording": true
+   }
+  ],
+  "ecm_moved": false,
+  "effort_candidates_for_video_review": [
+   {
+    "t": 1797365383.13,
+    "joint": 2,
+    "score": 128.8
+   },
+   {
+    "t": 1797365384.69,
+    "joint": 2,
+    "score": 117.0
+   },
+   {
+    "t": 1797365386.75,
+    "joint": 2,
+    "score": 114.4
+   },
+   {
+    "t": 1797365389.58,
+    "joint": 2,
+    "score": 112.2
+   },
+   {
+    "t": 1797365391.46,
+    "joint": 2,
+    "score": 90.2
+   },
+   {
+    "t": 1797365442.79,
+    "joint": 2,
+    "score": 59.0
+   },
+   {
+    "t": 1797365444.98,
+    "joint": 2,
+    "score": 54.1
+   },
+   {
+    "t": 1797365452.33,
+    "joint": 2,
+    "score": 89.6
+   },
+   {
+    "t": 1797365453.99,
+    "joint": 2,
+    "score": 84.3
+   },
+   {
+    "t": 1797365459.0,
+    "joint": 2,
+    "score": 64.0
+   },
+   {
+    "t": 1797365460.74,
+    "joint": 2,
+    "score": 77.8
+   },
+   {
+    "t": 1797365462.87,
+    "joint": 2,
+    "score": 113.9
+   },
+   {
+    "t": 1797365466.86,
+    "joint": 1,
+    "score": 63.0
+   },
+   {
+    "t": 1797365468.55,
+    "joint": 1,
+    "score": 114.4
+   },
+   {
+    "t": 1797365483.72,
+    "joint": 3,
+    "score": 60.8
+   }
+  ]
+ }
+}

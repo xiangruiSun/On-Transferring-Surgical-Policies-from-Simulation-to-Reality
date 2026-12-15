@@ -1,0 +1,20 @@
+{"t": 1797366174.1740286, "kind": "session_start", "resume": false, "attempt": "A200_Prep", "argv": [], "tail_hint": null, "release": false}
+{"t": 1797366203.6358888, "kind": "fs", "snap": "pre", "s": 3.4, "ok": true}
+{"t": 1797366304.0690105, "kind": "stage", "stage": "grasp", "args": "grasp 100", "s": 100.43, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797366309.6441126, "kind": "stage", "stage": "snap", "args": "snap s0 --fs", "s": 5.57, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797366310.323542, "kind": "detect", "snap": "s0", "src": "seen", "why": null, "tipR": [1007.0, 354.0], "disp": 118.67556612461492, "disp_ncc": 118.67556612461492, "disp_fs": 122.25896153662413, "len_px": 155.89928058576294}
+{"t": 1797366328.8200996, "kind": "stage", "stage": "needle", "args": "needle s0 1051,501 1043,490 1042,476 1040,462 1038,447 1035,434 1032,420 1029,406 1024,393 1019,379 1013,367 1007,354", "s": 18.5, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797366328.8223958, "kind": "corrective", "what": "pad_clearance_lift", "mm": [0.4379693895233747, 0.3292919002933046, -3.38364848922487], "low_mm": 0.5722708041048519}
+{"t": 1797366337.3791282, "kind": "stage", "stage": "shift", "args": "shift l1a 0.44 0.33 -3.38", "s": 8.56, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797366337.672714, "kind": "detect", "snap": "l1a", "src": "seen", "why": null, "tipR": [920.0, 302.0], "disp": 136.43709576034294, "disp_ncc": 136.43709576034294, "disp_fs": 135.8212109851048, "turned_deg": null, "height_mm": 25.764649742526267, "lateral_mm": 22.642514162799603}
+{"t": 1797366347.6157644, "kind": "stage", "stage": "rot", "args": "rot r1 35.0 920,302 964,300 74.3 l1a", "s": 9.94, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797366350.89662, "kind": "fs", "snap": "r1", "s": 3.28, "ok": true}
+{"t": 1797366351.1974764, "kind": "detect", "snap": "r1", "src": "adjudicated", "why": "NCC and FS tip disparity differ by -5.1 px", "tipR": [854.0, 285.0], "disp": 136.0185979743664, "disp_ncc": 136.0185979743664, "disp_fs": 141.10825523554678, "turned_deg": null, "height_mm": 25.56868474853534, "lateral_mm": 20.178435905486538}
+{"t": 1797366362.109279, "kind": "stage", "stage": "rot", "args": "rot r2 35.0 854,285 886,315 74.5 r1", "s": 10.91, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797366365.4063923, "kind": "fs", "snap": "r2", "s": 3.3, "ok": true}
+{"t": 1797366365.7127998, "kind": "detect", "snap": "r2", "src": "seen", "why": null, "tipR": [801.0, 199.0], "disp": 144.71165057580976, "disp_ncc": 144.71165057580976, "disp_fs": 145.96632101107474, "turned_deg": null, "height_mm": 30.387698489772436, "lateral_mm": 17.87887940374789}
+{"t": 1797366377.0017724, "kind": "stage", "stage": "rot", "args": "rot r3 35.0 801,199 820,240 70.0 r2", "s": 11.29, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797366380.3236864, "kind": "fs", "snap": "r3", "s": 3.32, "ok": true}
+{"t": 1797366386.2885633, "kind": "fs", "snap": "r3_again", "s": 3.25, "ok": true}
+{"t": 1797366386.2886436, "kind": "corrective", "what": "retake_snapshot", "snap": "r3_again"}
+{"t": 1797366387.069543, "kind": "session_end", "status": "stopped", "why": "needle not seen on two snapshots (r3_again: no needle-like thin structure attached to the instrument) -> no motion on a predicted tip (see ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_152254/r3_again_needle.png)", "grasped": true}

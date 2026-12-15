@@ -1,0 +1,1 @@
+needle_detect line on sr151450 is not the held needle (starts 250 px from the jaw, 377 px long)

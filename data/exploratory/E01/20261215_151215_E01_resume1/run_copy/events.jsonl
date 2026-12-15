@@ -1,0 +1,14 @@
+{"t": 1797365345.296606, "kind": "session_start", "resume": false, "attempt": "A199_Prep", "argv": [], "tail_hint": null, "release": false}
+{"t": 1797365356.2153533, "kind": "fs", "snap": "pre", "s": 3.33, "ok": true}
+{"t": 1797365499.553166, "kind": "stage", "stage": "grasp", "args": "grasp 99", "s": 143.34, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797365505.2811582, "kind": "stage", "stage": "snap", "args": "snap s0 --fs", "s": 5.73, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797365507.9432487, "kind": "session_end", "status": "stopped", "why": "needle not found on s0 (held_needle: NCC and FS tip disparity differ by -5.8 px; needle_detect: needle arc: 106 deg in the image, 2688 px, ellipse axes 445x557, tail confidence 0.26 -> ~/rl_live/full_run_1)", "grasped": true}
+{"t": 1797365539.2027392, "kind": "session_start", "resume": true, "attempt": null, "argv": ["--resume", "auto_1215_150905"], "tail_hint": null, "release": false}
+{"t": 1797365544.9942844, "kind": "stage", "stage": "snap", "args": "snap sr151219 --fs", "s": 5.79, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797365547.5735562, "kind": "detect", "snap": "sr151219", "src": "needle_detect", "why": "NCC and FS tip disparity differ by -7.0 px", "tipR": [1066.7, 565.3], "disp": 112.33168007088611, "disp_ncc": 112.33168007088611, "disp_fs": 119.32355601600766, "len_px": 446.54339066885683}
+{"t": 1797365564.1438491, "kind": "stage", "stage": "needle", "args": "needle sr151219 886,875 868,839 855,800 851,760 854,720 867,682 888,647 916,618 950,595 987,579 1026,569 1067,565", "s": 16.57, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797365572.4768367, "kind": "stage", "stage": "rot", "args": "rot r1 35.0 1067,565 1026,569 85.5 sr151219", "s": 8.33, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797365575.7542887, "kind": "fs", "snap": "r1", "s": 3.28, "ok": true}
+{"t": 1797365580.9898512, "kind": "fs", "snap": "r1_again", "s": 3.3, "ok": true}
+{"t": 1797365580.9899426, "kind": "corrective", "what": "retake_snapshot", "snap": "r1_again"}
+{"t": 1797365581.3036907, "kind": "session_end", "status": "stopped", "why": "needle not seen on two snapshots (r1_again: NCC and FS tip disparity differ by 13.2 px) -> no motion on a predicted tip (see ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_150905/r1_again_needle.png)", "grasped": true}

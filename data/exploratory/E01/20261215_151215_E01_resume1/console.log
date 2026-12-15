@@ -1,0 +1,19 @@
+1797365539.203 [15:12:19] == automatic trial auto_1215_150905 (grasp attempt A200); data -> ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_150905
+1797365544.994 [server] ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_150905/sr151219/fs_disp.npy  3.0 s (infer 2.476 s)
+1797365544.994 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/sr151219_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/sr151219_grid_L.jpg
+1797365545.599 [15:12:25] held_needle on sr151219: NCC and FS tip disparity differ by -7.0 px -> needle_detect
+1797365547.574 [15:12:27] sr151219 needle points (needle_detect): jaw side (886,875) -> tip (1067,565), 447 px
+1797365547.574 [15:12:27] resumed with the needle held, snapshot sr151219
+1797365564.144 needle disparities [116.9, 118.3, 119.5, 120.3, 121.0, 121.4, 121.5, 121.4, 121.1, 120.5, 119.6, 118.5]
+1797365564.144 FIXED (demo with its own calibration): grip 68.2 deg from demo, shape rms 0.42 mm, arc new 21.1 demo 21.0 mm
+1797365564.144 tip in tool frame mm: new [1.67, 15.6, 12.71] demo fixed [13.5, 7.94, 30.56] demo old [-37.14, -9.02, 79.11]
+1797365564.144 now wrist deg [163.0, 0.1, -0.2] ins 135.7 clearance 5.1 | target: orientation error 20.4 deg, wrist deg [129.2, 42.6, -77.0] ins 145.1 margins [26.6, 43.8, 94.9, 130.8, 37.4, 3.0] | path 20 steps, min clearance -1.3
+1797365564.144 STOPPED: path clearance -1.3 < 2.5
+1797365564.144 ROTATION to the best reachable placing pose: 70.5 deg about cam axis -0.8750 -0.3045 -0.3764 -> rot steps of <= 30 deg
+1797365564.144 [15:12:44] rotation needed 70.5 deg
+1797365572.477 dry-run checks passed, 18 steps
+1797365572.477 done: wrist deg [152.0, 19.9, -34.3] jaw -0.231 eff -0.206
+1797365572.477 views: ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/r1_grid_R.jpg ~/rl_live/full_run_1109/trials/../dev_unrecorded/auto_1215_150905/r1_grid_L.jpg
+1797365576.037 [15:12:56] r1: needle not seen (NCC and FS tip disparity differ by 13.9 px) -> new snapshot
+1797365581.304 [15:13:01] STOPPED: needle not seen on two snapshots (r1_again: NCC and FS tip disparity differ by 13.2 px) -> no motion on a predicted tip (see ~/rl_live/full_run_1109/dev_unrecorded/auto_1215_150905/r1_again_needle.png)
+1797365581.304 [15:13:01] needle kept in the jaw, arm stays where it is (no automatic release); continue with:  python3 trial_auto_v3.py --resume auto_1215_150905
