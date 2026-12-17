@@ -1,0 +1,13 @@
+start,start_shift,method,trial,result,judged_by,height_mm,lateral_mm,orientation_error_deg,time_s,note
+P02,4 mm image left,without RL,GEO02,not completed,program,,,11.5,98,needle tip not visible during the descent
+P02,4 mm image left,with RL,RL06,success,program,5.5,0.6,15.6,109,
+P03,4 mm image up,without RL,GEO03,success,program,3.7,0.0,14.8,128,
+P03,4 mm image up,with RL,RL07,success,program,4.1,0.5,14.7,135,
+P04,4 mm image right,without RL,GEO04,success,program,3.3,0.2,7.8,103,
+P04,4 mm image right,with RL,RL08,success,operator,3.6,0.0,7.6,124,height and lateral offset predicted from the arm motion
+P05,4 mm image down,without RL,GEO05,success,operator,3.6,0.0,8.3,111,height and lateral offset predicted from the arm motion
+P05,4 mm image down,with RL,RL09,not completed,program,,,,42,force guard stop during a shift before the entry point was reached
+P05,4 mm image down,with RL,rerun,success,reported,,,,,separate rerun; no measurements available
+P06,no shift,without RL,GEO06,success,program,3.2,0.3,5.3,114,
+P06,no shift,with RL,RL10,not completed,program,,,5.7,131,force guard stop in the last descent; probable contact (operator judged it a success)
+P06,no shift,with RL,rerun,success,reported,,,,,separate rerun; no measurements available
