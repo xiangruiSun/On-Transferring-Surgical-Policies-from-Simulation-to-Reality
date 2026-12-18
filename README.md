@@ -76,7 +76,7 @@ tip to 15 / 8 / 3.5 mm above the entry sticker -> machine verdict. The needle st
 | `full_run/tools/engage_sweep.py` | engages the instrument disks by a wrist sweep when dVRK skipped the engage (tool tip outside the cannula at start-up) |
 | `full_run/tools/rec_video.py`, `demo_driver.sh` | endoscope video recorder and the recorded-demo wrapper |
 | `full_run/tools/rec/` | [trial recorder](full_run/tools/rec/README.md): stereo video, robot data, operator marks; metrics with confidence intervals |
-| `data/` | [recorded full trials](data/README.md) E07 and E08: original stereo video, ROS 2 bag, events, results (Git LFS); [exploratory trials](data/exploratory/README.md) without video |
+| `data/` | [Full run on three stages](<data/full run on three stages/README.md>) contains six reach, grasp, and place trials with robot data and final operator assessments. E07 and E08 also include stereo video. |
 | `full_run/tools/e2e_report.py` | per-trial report used by the recorder (time, actions, corrections, perception, calibration) |
 | `S1/A_check/collect_roll.py`, `fit_roll_1110pm3.py` | roll-model data collection and fit, to be redone after every calibration |
 | `S1/C_r6cal/r6_calib.py`, `run_phase.sh`, `scene_inputs.json` | calibration phases (manifest / probe / grid / fit) and the scene inputs of the last calibration |
@@ -90,7 +90,7 @@ tip to 15 / 8 / 3.5 mm above the entry sticker -> machine verdict. The needle st
 * Paths are those of the lab machine: the code expects `~/rl_live/full_run_1109` (= `full_run/`),
   `~/rl_live/sim2real_20261106/S1` (= `S1/`) and `~/rl_live/sim2real_20261025/step1d_calib`; ROS 2 Jazzy + dVRK;
   FoundationStereo on a second machine: set `FS_REMOTE` (placeholder `FS_USER@FS_HOST`) in `S1/trials/env.sh`.
-* Recorded trials (stereo video, robot data) are in [`data/`](data/README.md), stored with Git LFS. Other recorded data (images, disparities, attempts) is not part of this repository.
+* The [recorded trials](data/README.md) use Git LFS for videos and ROS 2 bags.
 * Status 2026-11-10 evening: first fully automatic success `T02` (grasp, 65 deg rotation in two steps, stepwise approach,
   descent; final tip 2.3 mm above the entry, 0.6 mm lateral, machine verdict). The camera / needle layout must keep the needle tip
   visible at the placing pose (instrument not between camera and needle); calibration, pad plane, site and roll model are
