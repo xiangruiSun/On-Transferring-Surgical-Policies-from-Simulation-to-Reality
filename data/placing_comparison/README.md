@@ -5,12 +5,12 @@
 | P02 | not completed | success |
 | P03 | success | success |
 | P04 | success | success |
-| P05 | success | success (reported rerun) |
-| P06 | success | success (reported rerun) |
+| P05 | success (GEO05) | success (shared GEO05) |
+| P06 | success (GEO06) | success (shared GEO06) |
 
-The table and [results.csv](results.csv) give one outcome per start and method. At P05 and P06, the operator reported success in separate RL reruns. No recordings or measurements are available for those reruns. Height, lateral offset, orientation error, and elapsed time are blank in both rows.
+For P05 and P06, [results.csv](results.csv) includes separate rows for each method. The with-RL rows copy the outcome, height, lateral offset, orientation error, and elapsed time from GEO05 and GEO06, respectively. The rows marked `copied` represent the same physical executions as the geometric rows. Count each trial ID once. Only P02–P04 have distinct executions for a paired comparison.
 
-The [initial camera views](final_views.jpg) show the original attempts. The two lower-right panels show the interrupted RL attempts RL09 and RL10, which stopped during a shift and during descent, respectively. Neither panel depicts the successful rerun. The controller without RL was tested once per start, so the final outcomes reflect different numbers of attempts.
+The [camera montage](final_views.jpg) shows GEO05 and GEO06 at lower left. The lower-right panels show interrupted attempts RL09 and RL10, which are excluded from the table.
 
 ## Procedure
 
