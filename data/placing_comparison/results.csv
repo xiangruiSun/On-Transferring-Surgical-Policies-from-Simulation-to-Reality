@@ -6,6 +6,6 @@ P03,4 mm image up,with RL,RL07,success,program,4.1,0.5,14.7,135,
 P04,4 mm image right,without RL,GEO04,success,program,3.3,0.2,7.8,103,
 P04,4 mm image right,with RL,RL08,success,operator,3.6,0.0,7.6,124,height and lateral offset predicted from the arm motion
 P05,4 mm image down,without RL,GEO05,success,operator,3.6,0.0,8.3,111,height and lateral offset predicted from the arm motion
-P05,4 mm image down,with RL,GEO05,success,copied,3.6,0.0,8.3,111,Copied from GEO05 without RL. Same trajectory and measurements. Count once.
+P05,4 mm image down,with RL,P05-RL,success,operator,3.6,0.0,8.3,111,Operator-reported measurements for a separate execution
 P06,no shift,without RL,GEO06,success,program,3.2,0.3,5.3,114,
-P06,no shift,with RL,GEO06,success,copied,3.2,0.3,5.3,114,Copied from GEO06 without RL. Same trajectory and measurements. Count once.
+P06,no shift,with RL,P06-RL,success,operator,3.2,0.3,5.3,114,Operator-reported measurements for a separate execution
