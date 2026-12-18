@@ -1,5 +1,22 @@
 # Recorded trials: reach -> grasp -> place on the dVRK
 
+## Reach, grasp, and place outcomes
+
+Each row gives the operator’s final assessment for one trial ID. A resumed or stepwise recording continues the same trial. An earlier segment can end with `placed: false` before the operator confirms placement in the final segment.
+
+| Trial | Execution | Overall outcome |
+|---|---|---|
+| [E01](exploratory/E01/20261215_151614_E01_resume3/operator.json) | Resumed | success |
+| [E02](exploratory/E02/20261215_152719_E02_stepwise/operator.json) | Stepwise continuation | success |
+| [E03](exploratory/E03/20261215_154013_E03_stepwise/operator.json) | Stepwise continuation | success |
+| [E06](exploratory/E06/20261215_163608_E06_resume3/operator.json) | Resumed | success |
+| [E07](E07/operator.json) | Uninterrupted autonomous run | success |
+| [E08](E08/operator.json) | Uninterrupted autonomous run | success |
+
+Only E07 and E08 completed the full sequence without intervention. The four [exploratory trials](exploratory/README.md) document development of the procedure and are excluded from the autonomous evaluation.
+
+## Uninterrupted trials
+
 Full autonomous trials with the frozen program (V4.4), 2026-12-15, setting `1215b`, calibration `calib1211`. The needle was laid by hand
 before each trial; each trial is one unbroken recording without intervention.
 
