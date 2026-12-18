@@ -2,11 +2,13 @@
 
 | Start | Without RL | With RL |
 |---|---|---|
-| P02 | not completed | success |
+| P02 | fail (heavy occlusion) | success |
 | P03 | success | success |
 | P04 | success | success |
 | P05 | success (GEO05) | success (P05-RL) |
 | P06 | success (GEO06) | success (P06-RL) |
+
+At P02, the arm started 4 mm to the left in the image. Heavy occlusion hid the needle tip during descent, preventing the geometric controller (GEO02) from tracking it to the target. With RL enabled, RL06 placed the tip 0.6 mm laterally from the entry point and 5.5 mm above it. This pair suggests that the learned policy may reduce reliance on continuous tip visibility. More trials with controlled occlusion would be needed to establish that effect.
 
 The operator confirmed that the two controllers were run separately at P05 and P06. At each start, the operator reported identical tip height, lateral offset, orientation error, and elapsed time for the two executions. [results.csv](results.csv) uses P05-RL and P06-RL as identifiers for the successful RL runs. The repository contains no raw logs for those two runs.
 

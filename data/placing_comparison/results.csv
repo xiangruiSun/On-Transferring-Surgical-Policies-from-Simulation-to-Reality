@@ -1,5 +1,5 @@
 start,start_shift,method,trial,result,judged_by,height_mm,lateral_mm,orientation_error_deg,time_s,note
-P02,4 mm image left,without RL,GEO02,not completed,program,,,11.5,98,needle tip not visible during the descent
+P02,4 mm image left,without RL,GEO02,fail,program,,,11.5,98,heavy occlusion prevented the geometric controller from tracking the needle tip during descent
 P02,4 mm image left,with RL,RL06,success,program,5.5,0.6,15.6,109,
 P03,4 mm image up,without RL,GEO03,success,program,3.7,0.0,14.8,128,
 P03,4 mm image up,with RL,RL07,success,program,4.1,0.5,14.7,135,

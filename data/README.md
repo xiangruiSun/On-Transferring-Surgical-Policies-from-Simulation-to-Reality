@@ -1,5 +1,9 @@
-# Recorded trials
+# dVRK needle manipulation experiments
 
-[Full run on three stages](<full run on three stages/README.md>) contains all six reach, grasp, and place trials. Each trial has one final operator assessment across all recording segments.
+## [Reach, grasp, and place](<full run on three stages/README.md>)
 
-The [placing comparison](placing_comparison/) is a separate experiment.
+In six trials, the robot reached for a needle on the pad, grasped it, and positioned its tip above the entry point for insertion. The operator assessed final placement once per trial. Four trials included resumed or assisted steps, and two ran without interruption.
+
+## [Needle placement with and without RL](placing_comparison/README.md)
+
+Starting with the needle already grasped, we compared the geometric controller with the same controller augmented by a learned rotation policy. We tested five starting positions, one unshifted and four displaced by 4 mm left, right, up, or down in the image. Each pair used the same grasp and initial needle-pose estimate. We assessed tip position, orientation, tissue contact, and manual assistance.
