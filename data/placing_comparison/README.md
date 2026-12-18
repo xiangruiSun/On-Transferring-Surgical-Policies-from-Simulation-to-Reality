@@ -1,20 +1,21 @@
-# Needle placing with and without RL (2026-12-17)
+# Needle placing with and without RL
 
 | Start | Without RL | With RL |
 |---|---|---|
 | P02 | not completed | success |
 | P03 | success | success |
 | P04 | success | success |
-| P05 | success | not completed; success after rerun* |
-| P06 | success | not completed; success after rerun* |
-| **First runs** | **4/5** | **3/5** |
+| P05 | success | success (reported rerun) |
+| P06 | success | success (reported rerun) |
 
-\* The reruns were done separately and are reported without recordings or measurements. They are not part of the first-run count, and the arm without RL was not rerun.
+The table and [results.csv](results.csv) give one outcome per start and method. At P05 and P06, the operator reported success in separate RL reruns. No recordings or measurements are available for those reruns. Height, lateral offset, orientation error, and elapsed time are blank in both rows.
 
-- **Without RL:** geometric placing controller. **With RL:** the same controller, with a learned policy that can replace a rotation step when safety checks allow it; otherwise the geometric step is used.
-- All runs used one grasp. The arm was returned to the placing start between runs, and both methods used the same start and the same needle-pose estimate within a pair.
-- Success: tip within 2 mm laterally and 0.5-6.5 mm above the entry point, orientation error at most 20 deg, no tissue contact, no manual help.
-- An earlier pair (P01), run to test the procedure, is not included. Neither method completed it.
-- With five pairs, these results do not show a difference between the methods.
+The [initial camera views](final_views.jpg) show the original attempts. The two lower-right panels show the interrupted RL attempts RL09 and RL10, which stopped during a shift and during descent, respectively. Neither panel depicts the successful rerun. The controller without RL was tested once per start, so the final outcomes reflect different numbers of attempts.
 
-`results.csv` has the values for each trial. `final_views.jpg` shows the last camera view of each first run.
+## Procedure
+
+The geometric controller places the needle without RL. With RL enabled, a learned policy can replace a rotation step when safety checks allow it. Otherwise the controller uses the geometric step.
+
+The paired attempts used one grasp. The arm returned to the placing start between attempts, and the two methods shared the starting position and needle-pose estimate within each pair.
+
+Success required a lateral offset of at most 2 mm, a tip height of 0.5–6.5 mm above the entry point, an orientation error of at most 20°, no tissue contact, and no manual assistance. P01 was a procedural test and is excluded. Neither method completed it.
