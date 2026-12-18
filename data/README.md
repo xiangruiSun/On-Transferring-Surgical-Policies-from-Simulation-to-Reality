@@ -7,3 +7,7 @@ In six trials, the robot reached for a needle on the pad, grasped it, and positi
 ## [Needle placement with and without RL](placing_comparison/README.md)
 
 Starting with the needle already grasped, we compared the geometric controller with the same controller augmented by a learned rotation policy. We tested five starting positions, one unshifted and four displaced by 4 mm left, right, up, or down in the image. Each pair used the same grasp and initial needle-pose estimate. We assessed tip position, orientation, tissue contact, and manual assistance.
+
+## [Standalone needle placement](placing_evaluation/README.md)
+
+An operator assessed pre-insertion alignment in 30 trials, ten per setting. The trial and summary tables reserve space for tip position and angular errors. Quantitative measurements are pending.

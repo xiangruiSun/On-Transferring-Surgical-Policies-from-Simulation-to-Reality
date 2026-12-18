@@ -1,0 +1,5 @@
+setting,trials,operator_successes,position_n,mean_position_error_mm,angular_n,mean_angular_error_deg
+1,10,10,,,,
+2,10,10,,,,
+3,10,9,,,,
+Overall,30,29,,,,
