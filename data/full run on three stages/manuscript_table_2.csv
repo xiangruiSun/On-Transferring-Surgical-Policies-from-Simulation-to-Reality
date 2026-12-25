@@ -1,0 +1,8 @@
+Metric,Reach,Grasp,Place
+Stage completion,6/6 (100%),6/6 (100%),6/6 (100%)
+95% CI,62.6–100%,54.1–100%,46.7–100%
+Position error (mm),0.17 ± 0.09,0.27 ± 0.12,0.41 ± 0.13
+Angular deviation (°),13.3 ± 2.4,—,39.0 ± 20.8
+Execution time (s),5.0 ± 0.9,18.1 ± 0.6,180.0 ± 3.1
+Safety Intervention,0/6,0/6,0/6
+Unintended contacts,0/6,0/6,0/6
