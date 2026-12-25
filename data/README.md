@@ -1,5 +1,11 @@
 # dVRK needle manipulation experiments
 
+## Manuscript results
+
+[Table 1 — Controller comparison](placing_comparison/README.md) · [Table 2 — Six full sequences](<full run on three stages/README.md>)
+
+Each linked page includes the reported table, a CSV download, and the scope of the underlying records. The standalone placement study covers a separate set of 30 trials.
+
 ## [Reach, grasp, and place](<full run on three stages/README.md>)
 
 In six trials, the robot reached for a needle on the pad, grasped it, and positioned its tip above the entry point for insertion. The operator assessed final placement once per trial. Four trials included resumed or assisted steps, and two ran without interruption.
