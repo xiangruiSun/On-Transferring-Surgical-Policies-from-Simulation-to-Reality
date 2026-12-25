@@ -1,5 +1,9 @@
 # Standalone needle placement evaluation
 
+[Table 1 — Controller comparison](../placing_comparison/README.md) · [Table 2 — Six full sequences](<../full run on three stages/README.md>)
+
+The two manuscript tables cover different trials from the 30 standalone placements below.
+
 The operator judged the retained needle ready for insertion in 29 of 30 trials across three settings. This assessment covers pre-insertion alignment only. Quantitative measurements and independent reference data are pending.
 
 [Trial records](trials.csv) · [Quantitative summary](summary.csv)
