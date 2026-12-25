@@ -1,5 +1,27 @@
 # Needle placing with and without RL
 
+## Table 1. Controller performance on the dVRK
+
+[Download the manuscript values](manuscript_table_1.csv)
+
+| Metric | Direct transfer | Control only | Control + RL |
+|---|---:|---:|---:|
+| Success rate | 0/30 (0%) | 4/5 (80%) | 5/5 (100%) |
+| 95% CI for success | 0–11.6% | 28.4–99.5% | 47.8–100% |
+| Position error (mm) | — | 0.13 ± 0.10 | 0.28 ± 0.28 |
+| Orientation error (°) | — | 9.5 ± 3.7 | 10.3 ± 4.6 |
+| Execution time (s) | — | 210.8 ± 11.5 | 218.6 ± 10.8 |
+| Safety interventions | — | 1/5 (20%) | 0/5 (0%) |
+| Unintended contacts | — | 0/5 (0%) | 0/5 (0%) |
+
+Direct transfer stopped at Reach in all 30 trials. Dashes indicate metrics the manuscript does not report. Control only used geometric control throughout. Control + RL used learned policies for Reach and Place and geometric control for Grasp.
+
+The manuscript reports means ± sample standard deviations. Position and orientation errors include the four successful Control only trials and all five Control + RL trials. Execution times include all five attempts per controller.
+
+The manuscript reports full sequences. The [paired placement records](results.csv) below start with a grasped needle and time only the placement step. Those records alone cannot reproduce the full-sequence times.
+
+## Paired placement records
+
 | Start | Without RL | With RL |
 |---|---|---|
 | P02 | fail (heavy occlusion) | success |
