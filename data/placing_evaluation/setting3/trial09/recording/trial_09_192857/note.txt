@@ -1,0 +1,1 @@
+setting 3 trial 9; centre-left start = grasp-fit pose shifted (-180,0) px, 7 mm up; 5-move sequence

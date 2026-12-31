@@ -4,7 +4,7 @@
 
 The two manuscript tables cover different trials from the 30 standalone placements below.
 
-The operator judged the retained needle ready for insertion in 29 of 30 trials across three settings. This assessment covers pre-insertion alignment only. Quantitative measurements and independent reference data are pending.
+The operator judged the retained needle ready for insertion in 29 of 30 trials across three settings. This assessment covers pre-insertion alignment only. Tip position estimates from the controller's stereo reads are entered for 11 trials. Independent reference measurements and angular errors are pending.
 
 [Trial records](trials.csv) · [Quantitative summary](summary.csv)
 
@@ -14,6 +14,21 @@ Express all measurements in the same 3D frame. Position error is the Euclidean d
 
 ## Recording results
 
-Each setting has ten blank slots. Match each slot to a recording ID before entering the operator outcome and measurements. Record the reference method and source path. Distinguish independent measurements from controller estimates. Leave unavailable values blank and explain omissions in the notes.
+All 30 slots are matched to their recordings. `trials.csv` gives the recording ID, the operator outcome, the source folder, and notes for each trial. Position errors are entered only where the trial record states both the height above the entry and the lateral offset of the final tip (setting 2, all ten trials; setting 1, trial 2). These values come from the stereo reads that guided the controller, so they are controller estimates and not independent measurements. The controller holds the tip about 3.5 mm above the site by design, and this height is part of the reported distance. Angular error was not measured and stays blank.
 
-Compute each mean over all measurable trials, including unsuccessful placements. Report the sample size for each metric and pool individual observations for the overall mean. The summary currently contains only the reported trial and operator success counts.
+Each mean in `summary.csv` covers the trials with a position value, including unsuccessful placements where measured. The sample size is given for each metric.
+
+## Trial data
+
+`setting1/`, `setting2/`, and `setting3/` each hold `trial01/` to `trial10/`:
+
+| Folder | Content |
+|---|---|
+| `recording/` | ROS 2 bag with robot states and commands, stereo stills at the start and end, and the recorder's result file. Setting 1 trial 1 has two parts. |
+| `placing/` | Per-step logs, robot states, and stereo stills of the placement. |
+| `code/` | Copies of the scripts and inputs used for the trial. |
+| `README.md` | Start pose, steps, final pose, and the operator outcome as noted on the day. |
+
+`trial01/` of each setting also holds that setting's calibration. The bags contain no images; the recordings have no video.
+
+The repository currently holds the text records of each trial: notes, logs, robot states, bag metadata, and code. The ROS 2 bag files (`.mcap`), the stereo stills (`.png`), and the depth arrays (`.npy`, `.npz`) are not uploaded yet; they total about 4.6 GB and will be added through Git LFS.

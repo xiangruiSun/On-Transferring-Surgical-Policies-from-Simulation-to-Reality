@@ -1,0 +1,6 @@
+# Setting 2 — placing trial 10 (2026-11-05) — RESULT: success (user)
+Start (user accepted): new wrist -60/-20/60 (from s2_search.py target 850 330); jaw nearly vertical from the bottom centre across the disk, needle arc to the upper right, tip above the right edge of the disk; j0 -1.3292, j1 -0.4281, ins 152.04 mm (1.4 mm shallower than the search result for clearance; 150.4 put the hinge below the image). Same grasp as trials 01-09 (grip 170.8 deg); calibration in ../trial01/calibration_setting2.
+Before the start move: retracted 2 x 3 mm from the trial 09 placed pose.
+Placing: direct path to the best reachable orientation had only 3.5 mm modelled clearance -> waypoint at the calibration pose (wp, path min 8.5 mm) -> best reachable orientation (br, path min 9.3 mm; 20.8 deg by the model) -> phase2 to 8 mm (c1, --ins-eff 1.0; 22 steps, insertion effort change -0.79 = pull-out friction) -> settling move 0.6 mm (c1b) -> 3.5 mm (c2; 9 steps, no guard trips, insertion effort change 0.051).
+Final (final/): q -1.4119 -0.2981 158.73 mm, wrist -31.3/-72.3/76.6, jaw -0.233; tip read by eye at right (935.0, 794.2), left (820.2, 795.3).
+Stereo metric (tip_metric.py): disp 114.8: Z 88.3, height above entry 4.4 mm, lateral 0.2 mm

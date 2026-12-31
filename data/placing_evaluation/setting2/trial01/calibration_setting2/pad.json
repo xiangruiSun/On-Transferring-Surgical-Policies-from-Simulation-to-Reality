@@ -1,0 +1,15 @@
+{
+ "normal": [
+  -0.11763488146505438,
+  0.07590509152875718,
+  -0.9901517316768746
+ ],
+ "d": 0.10588673081624529,
+ "n_points": 5140,
+ "inlier_frac": 0.1997357581409808,
+ "max_resid_mm": 0.228714367895482,
+ "rms_mm": 0.09489358681912745,
+ "margin_mm": 2.0,
+ "base_tip_height_mm": 29.24098485020185,
+ "source": "FS plane (pre3 of C_r6cal) mapped with calibration_tcp.json (pin-corrected); shifted margin_mm toward free space (user option A 2026-10-28)"
+}

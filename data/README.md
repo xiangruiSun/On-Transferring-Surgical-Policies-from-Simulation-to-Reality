@@ -16,4 +16,4 @@ Starting with the needle already grasped, we compared the geometric controller w
 
 ## [Standalone needle placement](placing_evaluation/README.md)
 
-An operator assessed pre-insertion alignment in 30 trials, ten per setting. The trial and summary tables reserve space for tip position and angular errors. Quantitative measurements are pending.
+An operator assessed pre-insertion alignment in 30 trials, ten per setting. The trial table, the summary, and the text records of each trial are included; bags and images are still to be uploaded. Tip position estimates from the controller are entered for 11 trials; independent measurements and angular errors are pending.

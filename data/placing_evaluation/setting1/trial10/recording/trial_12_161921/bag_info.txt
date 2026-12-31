@@ -1,0 +1,51 @@
+
+Files:             bag_0.mcap
+Bag size:          44.9 MiB
+Storage id:        mcap
+ROS Distro:        jazzy
+Duration:          117.901906381s
+Start:             Nov  5 2026 16:19:26.702655814 (1793913566.702655814)
+End:               Nov  5 2026 16:21:24.604562195 (1793913684.604562195)
+Messages:          264852
+Topic information: Topic: /ECM/IO/SUJ_clutch | Type: sensor_msgs/msg/Joy | Count: 64 | Serialization Format: cdr
+                   Topic: /ECM/arm_clutch | Type: sensor_msgs/msg/Joy | Count: 37 | Serialization Format: cdr
+                   Topic: /ECM/endoscope_type | Type: std_msgs/msg/String | Count: 20 | Serialization Format: cdr
+                   Topic: /ECM/local/measured_cp | Type: geometry_msgs/msg/PoseStamped | Count: 11671 | Serialization Format: cdr
+                   Topic: /ECM/measured_cp | Type: geometry_msgs/msg/PoseStamped | Count: 11671 | Serialization Format: cdr
+                   Topic: /ECM/measured_js | Type: sensor_msgs/msg/JointState | Count: 11671 | Serialization Format: cdr
+                   Topic: /ECM/operating_state | Type: crtk_msgs/msg/OperatingState | Count: 100 | Serialization Format: cdr
+                   Topic: /ECM/setpoint_js | Type: sensor_msgs/msg/JointState | Count: 11671 | Serialization Format: cdr
+                   Topic: /PSM1/IO/SUJ_clutch | Type: sensor_msgs/msg/Joy | Count: 1 | Serialization Format: cdr
+                   Topic: /PSM1/IO/arm_clutch | Type: sensor_msgs/msg/Joy | Count: 100 | Serialization Format: cdr
+                   Topic: /PSM1/arm_clutch | Type: sensor_msgs/msg/Joy | Count: 0 | Serialization Format: cdr
+                   Topic: /PSM1/error | Type: std_msgs/msg/String | Count: 1 | Serialization Format: cdr
+                   Topic: /PSM1/goal_reached | Type: std_msgs/msg/Bool | Count: 188 | Serialization Format: cdr
+                   Topic: /PSM1/jaw/measured_js | Type: sensor_msgs/msg/JointState | Count: 11671 | Serialization Format: cdr
+                   Topic: /PSM1/jaw/move_jp | Type: sensor_msgs/msg/JointState | Count: 0 | Serialization Format: cdr
+                   Topic: /PSM1/jaw/setpoint_js | Type: sensor_msgs/msg/JointState | Count: 11671 | Serialization Format: cdr
+                   Topic: /PSM1/local/measured_cp | Type: geometry_msgs/msg/PoseStamped | Count: 11670 | Serialization Format: cdr
+                   Topic: /PSM1/local/setpoint_cp | Type: geometry_msgs/msg/PoseStamped | Count: 11671 | Serialization Format: cdr
+                   Topic: /PSM1/measured_cp | Type: geometry_msgs/msg/PoseStamped | Count: 11671 | Serialization Format: cdr
+                   Topic: /PSM1/measured_cv | Type: geometry_msgs/msg/TwistStamped | Count: 11671 | Serialization Format: cdr
+                   Topic: /PSM1/measured_js | Type: sensor_msgs/msg/JointState | Count: 11670 | Serialization Format: cdr
+                   Topic: /PSM1/move_cp | Type: geometry_msgs/msg/PoseStamped | Count: 0 | Serialization Format: cdr
+                   Topic: /PSM1/move_jp | Type: sensor_msgs/msg/JointState | Count: 131 | Serialization Format: cdr
+                   Topic: /PSM1/operating_state | Type: crtk_msgs/msg/OperatingState | Count: 319 | Serialization Format: cdr
+                   Topic: /PSM1/setpoint_cp | Type: geometry_msgs/msg/PoseStamped | Count: 11671 | Serialization Format: cdr
+                   Topic: /PSM1/setpoint_js | Type: sensor_msgs/msg/JointState | Count: 11671 | Serialization Format: cdr
+                   Topic: /PSM1/status | Type: std_msgs/msg/String | Count: 100 | Serialization Format: cdr
+                   Topic: /PSM1/tool_type | Type: std_msgs/msg/String | Count: 1 | Serialization Format: cdr
+                   Topic: /PSM1/warning | Type: std_msgs/msg/String | Count: 1 | Serialization Format: cdr
+                   Topic: /PSM2/jaw/measured_js | Type: sensor_msgs/msg/JointState | Count: 11670 | Serialization Format: cdr
+                   Topic: /PSM2/measured_cp | Type: geometry_msgs/msg/PoseStamped | Count: 11670 | Serialization Format: cdr
+                   Topic: /PSM2/measured_js | Type: sensor_msgs/msg/JointState | Count: 11670 | Serialization Format: cdr
+                   Topic: /SUJ/ECM/local/measured_cp | Type: geometry_msgs/msg/PoseStamped | Count: 11660 | Serialization Format: cdr
+                   Topic: /SUJ/ECM/measured_cp | Type: geometry_msgs/msg/PoseStamped | Count: 11660 | Serialization Format: cdr
+                   Topic: /SUJ/ECM/measured_js | Type: sensor_msgs/msg/JointState | Count: 11660 | Serialization Format: cdr
+                   Topic: /SUJ/PSM1/local/measured_cp | Type: geometry_msgs/msg/PoseStamped | Count: 11670 | Serialization Format: cdr
+                   Topic: /SUJ/PSM1/measured_cp | Type: geometry_msgs/msg/PoseStamped | Count: 11670 | Serialization Format: cdr
+                   Topic: /SUJ/PSM1/measured_js | Type: sensor_msgs/msg/JointState | Count: 11670 | Serialization Format: cdr
+                   Topic: /jhu_daVinci/left/camera_info | Type: sensor_msgs/msg/CameraInfo | Count: 3534 | Serialization Format: cdr
+                   Topic: /jhu_daVinci/right/camera_info | Type: sensor_msgs/msg/CameraInfo | Count: 3534 | Serialization Format: cdr
+Service:           0
+Service information: 

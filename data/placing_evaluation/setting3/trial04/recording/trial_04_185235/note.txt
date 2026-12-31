@@ -1,0 +1,1 @@
+setting 3 trial 4; start = grasp-fit pose shifted (450,0) px, 2 mm up, wrist 151/10/4; stepwise method

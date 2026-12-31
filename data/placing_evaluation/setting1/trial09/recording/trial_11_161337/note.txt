@@ -1,0 +1,1 @@
+setting 1 placing trial 9; start S9c; same grasp as trials 3-8

@@ -1,0 +1,1 @@
+setting 3 trial 2; start = grasp-fit pose shifted 7 mm right, 2 mm up, wrist 151/10/4; stepwise rotation with visual tip re-centring

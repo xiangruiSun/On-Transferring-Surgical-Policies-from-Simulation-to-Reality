@@ -1,0 +1,1 @@
+setting 2 trial 9; start = calibration pose shifted (-260,-60) px, wrist -10/-10/62, q -1.3667 -0.5975 148.91; same grasp

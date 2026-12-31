@@ -1,0 +1,1 @@
+setting 3 trial 5; start = grasp-fit pose shifted (150,-100) px, 4 mm up; faster sequence

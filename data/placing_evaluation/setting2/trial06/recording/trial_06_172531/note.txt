@@ -1,0 +1,1 @@
+setting 2 trial 6; start wrist 100/40/-70, jaw from lower right, tip above disk edge; same grasp

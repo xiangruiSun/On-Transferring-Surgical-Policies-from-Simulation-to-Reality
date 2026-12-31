@@ -1,0 +1,1 @@
+setting 2 trial 10; start wrist -60/-20/60, jaw vertical from bottom centre, needle upper-right; q -1.3292 -0.4281 152.04; same grasp

@@ -1,0 +1,1 @@
+setting 1 placing trial 10; start S10 (S9d + 10 mm image-up); same grasp as trials 3-9

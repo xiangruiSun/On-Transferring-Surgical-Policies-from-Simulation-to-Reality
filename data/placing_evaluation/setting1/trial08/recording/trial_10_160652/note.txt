@@ -1,0 +1,1 @@
+setting 1 placing trial 8; start S8c; same grasp as trials 3-7

@@ -1,0 +1,2 @@
+CONTINUATION of trial_02 (not a new trial): hover correction with phase2.py to bring the tip to the right-sticker entry
+USER RESULT: success ('this is good and this is the first trial'). trial_02 + trial_03 together = setting 1, trial 1. Hover correction (phase2.py): tip to 8 mm then 2 mm above the right-sticker entry; tip hidden behind the jaw at the end, final position from the model.

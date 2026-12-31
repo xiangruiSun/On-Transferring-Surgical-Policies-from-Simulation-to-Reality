@@ -1,0 +1,1 @@
+setting 2 trial 3; start = calibration pose shifted (+180,+60) px, 5 mm lower; same grasp

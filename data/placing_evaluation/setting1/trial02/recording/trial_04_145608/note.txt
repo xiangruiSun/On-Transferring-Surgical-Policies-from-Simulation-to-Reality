@@ -1,0 +1,2 @@
+setting 1 TRIAL 2 (autonomous placing with hover correction); entry = right sticker (user); user grasped by hand
+USER RESULT: success (setting 1, trial 2). Tip ~0.8 mm from the entry-sticker centre in the image, ~1.2 mm above the sticker surface (stereo).

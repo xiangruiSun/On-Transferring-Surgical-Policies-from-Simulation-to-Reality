@@ -1,0 +1,1 @@
+setting 3 trial 7; start = grasp-fit pose shifted (250,-220) px; 5-move sequence

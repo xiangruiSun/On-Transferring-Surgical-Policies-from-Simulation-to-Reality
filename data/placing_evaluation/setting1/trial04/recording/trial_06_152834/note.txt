@@ -1,0 +1,2 @@
+setting 1 TRIAL 4: start pose S4 chosen by Claude (hinge uv 1000,800, 30 mm above pad, wrist -120/40/40), user approved; same grasp as trial 3 (grip tr3); entry = right sticker
+AUTO RESULT (user to confirm): position ok — tip ~0.7 mm lateral, height ~1.5 mm (stereo NCC) to ~4 mm (eye read) above the entry, no contact; needle angle ~29 deg from taught (same unreachable grip as trial 3).

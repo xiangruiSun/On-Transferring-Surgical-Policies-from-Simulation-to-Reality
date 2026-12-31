@@ -1,0 +1,2 @@
+setting 1 TRIAL 7: start S7c (left side, jaw flat across the D, wrist 200/-60/-70), user approved; same grasp (grip tr3); entry = right sticker
+AUTO RESULT (user to confirm): tip on the entry sticker (~1 mm from centre in image); the 3.5 mm move stopped at 8/9 on light contact (guard +0.38), retracted 1.5 mm -> ~1.5 mm above. Needle ~29 deg off (unreachable grip).

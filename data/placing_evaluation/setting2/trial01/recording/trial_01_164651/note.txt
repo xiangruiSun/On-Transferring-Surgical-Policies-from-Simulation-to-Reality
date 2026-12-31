@@ -1,0 +1,1 @@
+setting 2 trial 1; user hand start, 3 mm lifted; needle clamped during calibration; grip 170.8 deg (fixed fit)

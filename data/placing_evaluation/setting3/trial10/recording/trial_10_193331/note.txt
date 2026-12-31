@@ -1,0 +1,1 @@
+setting 3 trial 10; lower-right start = grasp-fit pose shifted (350,+50) px, 2 mm up; 5-move sequence

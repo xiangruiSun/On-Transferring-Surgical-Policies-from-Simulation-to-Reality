@@ -1,0 +1,2 @@
+setting 1 TRIAL 6: start S6c (jaw tip beside the slit, needle flat over the D, wrist 140/-10/-60), user approved; same grasp (grip tr3); entry = right sticker
+USER RESULT: success ('ok stop and finish recording this is good'). Tip touched the sticker edge on the 3 mm move, lifted 2.5 mm over the entry; final tip on the entry sticker (~1 mm from centre in image), ~2.5 mm above by commanded motion; needle ~29 deg off (unreachable grip).

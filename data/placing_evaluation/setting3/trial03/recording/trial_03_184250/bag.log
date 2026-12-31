@@ -1,0 +1,51 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1793922171.925291337] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1793922171.925344635] [rosbag2_recorder]: Event publisher thread: Started
+[INFO] [1793922171.932539410] [rosbag2_recorder]: Starting recording to '/home/xsun97/rl_live/sim2real_20261105/W_place/tools/../setting_3/trial_03_184250/bag'
+[INFO] [1793922171.933964492] [rosbag2_recorder]: Listening for topics...
+[INFO] [1793922171.933985105] [rosbag2_recorder]: Recording...
+[INFO] [1793922171.934050493] [rosbag2_recorder]: Topics discovery started.
+[INFO] [1793922173.983879413] [rosbag2_recorder]: Subscribed to topic '/jhu_daVinci/right/camera_info'
+[INFO] [1793922173.984990615] [rosbag2_recorder]: Subscribed to topic '/jhu_daVinci/left/camera_info'
+[INFO] [1793922174.420082297] [rosbag2_recorder]: Subscribed to topic '/ECM/local/measured_cp'
+[INFO] [1793922174.421112011] [rosbag2_recorder]: Subscribed to topic '/ECM/measured_cp'
+[INFO] [1793922174.423076758] [rosbag2_recorder]: Subscribed to topic '/ECM/measured_js'
+[INFO] [1793922174.424207285] [rosbag2_recorder]: Subscribed to topic '/ECM/operating_state'
+[INFO] [1793922174.425261860] [rosbag2_recorder]: Subscribed to topic '/ECM/setpoint_js'
+[INFO] [1793922175.419399904] [rosbag2_recorder]: Subscribed to topic '/ECM/arm_clutch'
+[INFO] [1793922175.420434563] [rosbag2_recorder]: Subscribed to topic '/ECM/endoscope_type'
+[INFO] [1793922175.423437769] [rosbag2_recorder]: Subscribed to topic '/PSM1/arm_clutch'
+[INFO] [1793922175.424454887] [rosbag2_recorder]: Subscribed to topic '/PSM2/measured_cp'
+[INFO] [1793922175.425437167] [rosbag2_recorder]: Subscribed to topic '/PSM1/status'
+[INFO] [1793922175.426409001] [rosbag2_recorder]: Subscribed to topic '/PSM1/operating_state'
+[INFO] [1793922175.427309635] [rosbag2_recorder]: Subscribed to topic '/PSM1/measured_cv'
+[INFO] [1793922175.428393337] [rosbag2_recorder]: Subscribed to topic '/PSM1/measured_cp'
+[INFO] [1793922175.429416743] [rosbag2_recorder]: Subscribed to topic '/PSM2/measured_js'
+[INFO] [1793922175.430122028] [rosbag2_recorder]: Subscribed to topic '/PSM1/local/setpoint_cp'
+[INFO] [1793922175.431110001] [rosbag2_recorder]: Subscribed to topic '/PSM1/tool_type'
+[INFO] [1793922175.432456259] [rosbag2_recorder]: Subscribed to topic '/ECM/IO/SUJ_clutch'
+[INFO] [1793922175.433094200] [rosbag2_recorder]: Subscribed to topic '/PSM1/IO/SUJ_clutch'
+[INFO] [1793922175.434153827] [rosbag2_recorder]: Subscribed to topic '/PSM1/jaw/setpoint_js'
+[INFO] [1793922175.435296679] [rosbag2_recorder]: Subscribed to topic '/PSM1/setpoint_js'
+[INFO] [1793922175.436386768] [rosbag2_recorder]: Subscribed to topic '/SUJ/PSM1/measured_js'
+[INFO] [1793922175.437550425] [rosbag2_recorder]: Subscribed to topic '/PSM1/jaw/measured_js'
+[INFO] [1793922175.438338978] [rosbag2_recorder]: Subscribed to topic '/SUJ/PSM1/measured_cp'
+[INFO] [1793922175.439425543] [rosbag2_recorder]: Subscribed to topic '/SUJ/ECM/measured_js'
+[INFO] [1793922175.440544913] [rosbag2_recorder]: Subscribed to topic '/SUJ/ECM/measured_cp'
+[INFO] [1793922175.441638641] [rosbag2_recorder]: Subscribed to topic '/PSM1/warning'
+[INFO] [1793922175.442729035] [rosbag2_recorder]: Subscribed to topic '/SUJ/ECM/local/measured_cp'
+[INFO] [1793922175.444062853] [rosbag2_recorder]: Subscribed to topic '/PSM1/measured_js'
+[INFO] [1793922175.444854351] [rosbag2_recorder]: Subscribed to topic '/PSM1/local/measured_cp'
+[INFO] [1793922175.446203474] [rosbag2_recorder]: Subscribed to topic '/PSM1/goal_reached'
+[INFO] [1793922175.447003254] [rosbag2_recorder]: Subscribed to topic '/SUJ/PSM1/local/measured_cp'
+[INFO] [1793922175.448121474] [rosbag2_recorder]: Subscribed to topic '/PSM1/IO/arm_clutch'
+[INFO] [1793922175.449316039] [rosbag2_recorder]: Subscribed to topic '/PSM2/jaw/measured_js'
+[INFO] [1793922175.450441852] [rosbag2_recorder]: Subscribed to topic '/PSM1/setpoint_cp'
+[INFO] [1793922175.451591449] [rosbag2_recorder]: Subscribed to topic '/PSM1/error'
+[INFO] [1793922188.487194707] [rosbag2_recorder]: Subscribed to topic '/PSM1/move_cp'
+[INFO] [1793922188.491624408] [rosbag2_recorder]: Subscribed to topic '/PSM1/jaw/move_jp'
+[INFO] [1793922191.003333964] [rosbag2_recorder]: Subscribed to topic '/PSM1/move_jp'
+[INFO] [1793922636.549681244] [rosbag2_recorder]: Topics discovery stopped.
+[INFO] [1793922636.549821430] [rosbag2_recorder]: Pausing recording.
+[INFO] [1793922636.549856858] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1793922636.562256836] [rosbag2_recorder]: Recording stopped
+[INFO] [1793922636.585617601] [rosbag2_recorder]: Event publisher thread: Exited

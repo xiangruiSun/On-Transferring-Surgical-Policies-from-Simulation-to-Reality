@@ -1,0 +1,2 @@
+total rotation 60.8 deg about camera axis [-0.9483, 0.1159, -0.2955]
+target wrist [116.2, 8.8, 56.0] current [151.2, 10.3, 4.3]

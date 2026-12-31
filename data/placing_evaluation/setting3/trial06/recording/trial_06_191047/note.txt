@@ -1,0 +1,1 @@
+setting 3 trial 6; start = grasp-fit pose shifted (550,-80) px; fast sequence with along-offset

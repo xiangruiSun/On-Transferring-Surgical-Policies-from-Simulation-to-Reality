@@ -1,0 +1,4 @@
+autonomous placing (place_repro.py), setting 1, user grasp by hand; includes prep: clamp, site+grip measurement, dry run
+result: fail (autonomous). phase 1 ok (lift 15, hover). phase 2 stopped by insertion-effort guard +0.309 at step 26/30; needle tip touching tissue near the upper end of the slit, ~160x175 px (~9 mm) from the entry-sticker target. Likely cause: wrist FK/M orientation error far from the demo wrist pose (roll 121 vs demo -30 deg). Placing data: ~/rl_live/sim2real_20261105/S1/P_place/t02
+video deleted; kept 180M robot data
+SUPERSEDED: placing was continued in trial_03_144733 with hover correction; user judged the combined trial a success (setting 1, trial 1).

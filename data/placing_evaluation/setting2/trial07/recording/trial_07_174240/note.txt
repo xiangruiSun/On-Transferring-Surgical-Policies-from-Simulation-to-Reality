@@ -1,0 +1,1 @@
+setting 2 trial 7; start wrist 100/20/-70, q -1.2099 -0.3922 152.33; same grasp

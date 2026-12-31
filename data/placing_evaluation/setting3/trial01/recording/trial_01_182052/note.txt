@@ -1,0 +1,1 @@
+setting 3 trial 1; start = user-accepted view pose q -1.3405 -0.2021 126.04, wrist 152/8/6; user hand grasp

@@ -1,0 +1,2 @@
+setting 1 TRIAL 3 (autonomous placing with hover correction); entry = right sticker (user); user grasped by hand
+USER RESULT: success (setting 1, trial 3). Grip ~168 deg from demo -> learned orientation unreachable (wrist yaw limit); best reachable pose 28.6 deg off via best_reach.py, then phase2 to 8/2 mm; last 3 mm move stopped by insertion guard at contact, retracted 1.5 mm; final tip ~0.6 mm lateral, ~1-2.6 mm above entry.
