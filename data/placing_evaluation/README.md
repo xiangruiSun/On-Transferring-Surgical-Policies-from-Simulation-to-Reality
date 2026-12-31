@@ -31,4 +31,4 @@ Each mean in `summary.csv` covers the trials with a position value, including un
 
 `trial01/` of each setting also holds that setting's calibration. The bags contain no images; the recordings have no video.
 
-The repository currently holds the text records of each trial: notes, logs, robot states, bag metadata, and code. The ROS 2 bag files (`.mcap`), the stereo stills (`.png`), and the depth arrays (`.npy`, `.npz`) are not uploaded yet; they total about 4.6 GB and will be added through Git LFS.
+The repository holds the text records of each trial (notes, logs, robot states, bag metadata, code) and the stereo stills. The stills were recorded as PNG and are stored here as JPEG (quality 88) under the same names, so a file listed as `right_rect.png` in a log is `right_rect.jpg` here. The ROS 2 bag files (`.mcap`, about 3.2 GB) and the depth arrays (`.npy`, `.npz`) are not in the repository.
