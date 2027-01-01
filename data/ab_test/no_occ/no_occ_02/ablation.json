@@ -1,0 +1,10 @@
+{
+ "condition": "no_occ",
+ "pose": "N2",
+ "program": "trial_auto_v46_noocc2.py",
+ "program_sha256": "462e96e16e81f640641313fe8d7933c469570286a745f4fcded75af6e1cdfe5f",
+ "exit_code": 1,
+ "written": "2027-01-01T18:03:04",
+ "calibration_used_sha256": "46655af2d6d0f6d13c9a1f8e185eb73aa1fcee681c8a7897d49c3482128f19ce",
+ "calibration_reference_sha256": "46655af2d6d0f6d13c9a1f8e185eb73aa1fcee681c8a7897d49c3482128f19ce"
+}

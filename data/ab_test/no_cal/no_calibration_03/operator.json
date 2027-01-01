@@ -1,0 +1,13 @@
+{
+ "t": 1798842750.1384192,
+ "reached": true,
+ "needle_in_jaw": true,
+ "placed": false,
+ "unintended_contacts": null,
+ "interventions": null,
+ "slips": null,
+ "dropped": null,
+ "tip_hidden_at_end": null,
+ "excluded_reason": null,
+ "note": "user verdict 2027-01-01 17:3x: reach and grasp success, place fail (label no_calibration 03). same conditions as 01 / 02 plus ecm reference replaced. rotation reached the planned orientation; stopped after the first move toward the entry (needle end not inside the search area on t0 / t0_again). the entry used, (988,825) measured 17:02, was stale: the phantom had been moved, sticker really near (1060,590), about 12-13 mm away."
+}

@@ -1,0 +1,15 @@
+{
+ "normal": [
+  0.04946635685605069,
+  0.0636082699023266,
+  -0.9967482468203406
+ ],
+ "d": 0.10814581367146077,
+ "n_points": 16794,
+ "inlier_frac": 0.47518533189972273,
+ "max_resid_mm": 0.40583696499748945,
+ "rms_mm": 0.22728915525642263,
+ "margin_mm": 2.0,
+ "base_tip_height_mm": 7.75735312849013,
+ "source": "FS plane (/home/xsun97/rl_live/full_run_1109/setting_1215b/base_snap, phantom moved after calibration) mapped with calibration_tcp.json (pin-corrected); shifted margin_mm toward free space; code/pad_from_snap_1109.py"
+}

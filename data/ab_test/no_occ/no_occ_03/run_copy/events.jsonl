@@ -1,0 +1,11 @@
+{"t": 1798844823.1595724, "kind": "session_start", "resume": false, "attempt": "A262_Prep", "ablation": "no_occ2 (narrowed)", "depth_ref": null, "argv": [], "tail_hint": null, "release": false}
+{"t": 1798844846.493082, "kind": "fs", "snap": "pre", "s": 15.89, "ok": true}
+{"t": 1798844974.5339735, "kind": "stage", "stage": "grasp", "args": "grasp 162", "s": 128.04, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1798844992.994973, "kind": "stage", "stage": "snap", "args": "snap s0 --fs", "s": 18.46, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1798844997.9060707, "kind": "detect", "snap": "s0", "src": "needle_detect (reversed)", "why": "no needle-like thin structure attached to the instrument", "tipR": [322.4, 222.8], "disp": null, "disp_ncc": null, "disp_fs": null, "len_px": 423.09143790866864}
+{"t": 1798845013.6317897, "kind": "stage", "stage": "needle", "args": "needle s0 674,197 647,224 617,249 586,271 552,289 516,302 478,310 440,310 403,301 369,283 342,256 322,223", "s": 15.73, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1798845013.6354644, "kind": "corrective", "what": "pad_clearance_lift", "mm": [0.21929174686047206, 0.6987925388772424, -4.079997923646106], "low_mm": -0.14521205001483128}
+{"t": 1798845035.7280889, "kind": "stage", "stage": "shift", "args": "shift l1a 0.22 0.70 -4.08", "s": 22.09, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1798845055.7097607, "kind": "fs", "snap": "l1a_again", "s": 15.89, "ok": true}
+{"t": 1798845055.7098544, "kind": "corrective", "what": "retake_snapshot", "snap": "l1a_again"}
+{"t": 1798845057.714188, "kind": "session_end", "status": "stopped", "why": "needle not seen on two snapshots (l1a_again: no needle end inside the search area) -> no motion on a predicted tip (see /home/xsun97/rl_live/full_run_1109/dev_unrecorded/auto_0101_180703/l1a_again_needle.png)", "grasped": true}

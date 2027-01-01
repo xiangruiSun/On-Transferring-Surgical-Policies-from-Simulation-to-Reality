@@ -1,0 +1,13 @@
+{
+ "t": 1798845081.2960312,
+ "reached": true,
+ "needle_in_jaw": true,
+ "placed": false,
+ "unintended_contacts": null,
+ "interventions": null,
+ "slips": null,
+ "dropped": null,
+ "tip_hidden_at_end": null,
+ "excluded_reason": null,
+ "note": "ablation 2027-01-01: w/o occlusion handling (narrowed definition, trial_auto_v46_noocc2.py), calibration of 17:4x, arrival guard 4 mm / 10 deg. grasp ok, site measured on s0 (1050,577). s0 needle points from needle_detect (held_needle found none). rotation needed 141 deg; after the first 4.1 mm lift no needle end inside the search area on l1a / l1a_again -> stopped before any rotation."
+}

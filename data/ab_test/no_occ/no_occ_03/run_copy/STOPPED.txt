@@ -1,0 +1,1 @@
+needle not seen on two snapshots (l1a_again: no needle end inside the search area) -> no motion on a predicted tip (see /home/xsun97/rl_live/full_run_1109/dev_unrecorded/auto_0101_180703/l1a_again_needle.png)

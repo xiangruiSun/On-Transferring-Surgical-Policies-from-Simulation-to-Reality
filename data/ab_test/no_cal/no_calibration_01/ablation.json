@@ -1,0 +1,10 @@
+{
+ "condition": "full",
+ "pose": "N2",
+ "program": "trial_auto_v45.py",
+ "program_sha256": "a57b4cb0b634fc1f275b67b03e399c5c491073a2afce3a34d25a1580aca091df",
+ "exit_code": 1,
+ "written": "2027-01-01T16:58:38",
+ "calibration_used_sha256": "f554e7609457c5cd2fe6ca2c032020e35926b3e16954d6b8931219a63d70e84e",
+ "calibration_reference_sha256": "f554e7609457c5cd2fe6ca2c032020e35926b3e16954d6b8931219a63d70e84e"
+}

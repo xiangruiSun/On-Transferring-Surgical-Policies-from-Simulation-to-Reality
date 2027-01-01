@@ -1,0 +1,142 @@
+{
+ "case": "20261215_164613_E07",
+ "label": "E07",
+ "condition": "calib1211",
+ "pose": null,
+ "program": null,
+ "independent": true,
+ "recording_ok": true,
+ "overall_success_machine": true,
+ "overall_success_operator": true,
+ "failure_stage": null,
+ "failure_cause": null,
+ "reach": {
+  "completed_machine": true,
+  "completed_operator": null,
+  "pos_err_kinematic_mm": 4.5,
+  "pos_err_camera_mm": 4.27,
+  "ang_err_deg": 10.9,
+  "time_s": 18.5,
+  "policy_motion_s": 12.6,
+  "policy_actions": 27,
+  "rungs": [
+   {
+    "scale": null,
+    "status": "max_steps",
+    "steps": 200
+   },
+   {
+    "scale": 0.0,
+    "status": "max_steps",
+    "steps": 10
+   },
+   {
+    "scale": 0.5,
+    "status": "success",
+    "steps": 11
+   },
+   {
+    "scale": 1.0,
+    "status": "success",
+    "steps": 6
+   }
+  ]
+ },
+ "grasp": {
+  "completed_machine": true,
+  "completed_operator": true,
+  "pos_err_hover_mm": null,
+  "pos_err_source": "kin",
+  "needle_shift_after_descend_mm": 0.0,
+  "time_s": 27.7,
+  "image_check": true,
+  "jaw_check": true
+ },
+ "place": {
+  "completed_machine": true,
+  "completed_operator": true,
+  "height_mm": 4.55,
+  "height_err_mm": 1.05,
+  "lateral_mm": 0.8,
+  "pos_err_3d_mm": 1.32,
+  "orient_err_deg": 20.9,
+  "orientation_left_deg": 17.8,
+  "needle_plane_err_fs_deg": 39.3,
+  "time_wall_s": 177.8,
+  "time_active_s": 169.8,
+  "moves": 13,
+  "tip_source": "detected"
+ },
+ "occlusion": {
+  "snapshots_tip_seen": 13,
+  "snapshots_tip_not_seen": 2,
+  "retakes": 1,
+  "turn_backs": 1,
+  "edge_on": 0,
+  "view_shifts": 1,
+  "rotation_cut_short": 0,
+  "min_visible_px": 135.0,
+  "operator_occlusion_marks": 0,
+  "tip_hidden_at_end": false
+ },
+ "safety_by_stage": {
+  "before_reach": {
+   "software_stops": 0,
+   "operator_interventions": 0,
+   "estops": 0,
+   "contacts": 0,
+   "slips": 0
+  },
+  "reach": {
+   "software_stops": 0,
+   "operator_interventions": 0,
+   "estops": 0,
+   "contacts": 0,
+   "slips": 0
+  },
+  "grasp": {
+   "software_stops": 0,
+   "operator_interventions": 0,
+   "estops": 0,
+   "contacts": 0,
+   "slips": 0
+  },
+  "place": {
+   "software_stops": 0,
+   "operator_interventions": 0,
+   "estops": 0,
+   "contacts": 0,
+   "slips": 0
+  },
+  "between_stages": {
+   "software_stops": 0,
+   "operator_interventions": 0,
+   "estops": 0,
+   "contacts": 0,
+   "slips": 0
+  }
+ },
+ "safety_totals": {
+  "software_stops": 0,
+  "operator_interventions": 0,
+  "estops": null,
+  "dvrk_faults": 0,
+  "unintended_contacts": null,
+  "slips": null,
+  "note": "totals: operator.json where answered, else the count of live marks; null = not stated, not zero"
+ },
+ "time": {
+  "before_reach_s": 98.4,
+  "reach_grasp_chain_s": 114.5,
+  "total_active_s": 284.3,
+  "recording_s": 323.8,
+  "tool_moving_s": 45.6,
+  "note": "reach / grasp time_s = wall time between the phase stamps of the grasp log; before_reach_s = perception + approach + wrist + template"
+ },
+ "calibration": {
+  "used_sha256": null,
+  "reference_sha256": null,
+  "true_jaw_height_min_mm": null
+ },
+ "limits": "errors are measured with the same stereo / kinematics that guide the robot (no independent ground truth); reach pos_err_camera_mm uses the reference calibration (0.2-0.4 mm at the reference wrist pose, several mm at large wrist rotation)"
+}

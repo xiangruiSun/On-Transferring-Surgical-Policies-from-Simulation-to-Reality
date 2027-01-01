@@ -1,0 +1,13 @@
+{
+ "t": 1798844113.3290188,
+ "reached": true,
+ "needle_in_jaw": true,
+ "placed": false,
+ "unintended_contacts": null,
+ "interventions": null,
+ "slips": null,
+ "dropped": null,
+ "tip_hidden_at_end": null,
+ "excluded_reason": null,
+ "note": "ablation 2027-01-01: w/o occlusion handling (narrowed definition, trial_auto_v46_noocc2.py: v5 detector, site measured after the grasp), calibration of 17:4x, arrival guard 4 mm / 10 deg. grasp ok, site measured on s0 (1059,589). rotation needed 108 deg; after the first 35 deg the needle was nearly edge-on (83 px long); on r2 / r2_again no needle end inside the search area -> stopped (no turn-back in this variant); tip then about 15 mm above the entry, 33 mm lateral."
+}

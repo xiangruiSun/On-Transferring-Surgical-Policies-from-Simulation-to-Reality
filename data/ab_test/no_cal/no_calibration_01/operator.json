@@ -1,0 +1,13 @@
+{
+ "t": 1798840941.1251993,
+ "reached": true,
+ "needle_in_jaw": true,
+ "placed": false,
+ "unintended_contacts": null,
+ "interventions": null,
+ "slips": null,
+ "dropped": null,
+ "tip_hidden_at_end": null,
+ "excluded_reason": null,
+ "note": "user verdict 2027-01-01 17:0x: reach and grasp success, place fail. full + v5 detector (trial_auto_v45.py), no recalibration after the psm1 suj move (36.7 mm / 15 deg, tool 1.9 mm off at base), arrival guard lifted to 4 mm / 10 deg. rotation ended 136.5 deg before the planned orientation; stopped by the insertion effort guard going down from 8.1 mm."
+}

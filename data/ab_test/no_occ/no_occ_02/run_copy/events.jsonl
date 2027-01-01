@@ -1,0 +1,23 @@
+{"t": 1798844253.1491013, "kind": "session_start", "resume": false, "attempt": "A261_Prep", "ablation": "no_occ2 (narrowed)", "depth_ref": null, "argv": [], "tail_hint": null, "release": false}
+{"t": 1798844276.888458, "kind": "fs", "snap": "pre", "s": 15.93, "ok": true}
+{"t": 1798844401.4866688, "kind": "stage", "stage": "grasp", "args": "grasp 161", "s": 124.6, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1798844419.5100338, "kind": "stage", "stage": "snap", "args": "snap s0 --fs", "s": 18.02, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1798844422.5060148, "kind": "detect", "snap": "s0", "src": "seen", "why": null, "tipR": [291.0, 279.0], "disp": 106.09682258858322, "disp_ncc": 106.09682258858322, "disp_fs": 106.18313287644685, "len_px": 262.1392813442549}
+{"t": 1798844436.7783773, "kind": "stage", "stage": "needle", "args": "needle s0 506,375 483,382 460,385 436,385 412,382 389,376 367,366 347,354 329,339 313,321 300,301 291,279", "s": 14.27, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1798844436.7817457, "kind": "corrective", "what": "pad_clearance_lift", "mm": [0.28473835948627596, 0.8277559978926041, -4.739987601752699], "low_mm": -0.8201388351560396}
+{"t": 1798844459.52235, "kind": "stage", "stage": "shift", "args": "shift l1a 0.28 0.83 -4.74", "s": 22.74, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1798844459.7899003, "kind": "detect", "snap": "l1a", "src": "seen", "why": null, "tipR": [248.0, 239.0], "disp": 111.97105203247273, "disp_ncc": 111.6090791179893, "disp_fs": 111.97105203247273, "turned_deg": 0.26560440900457194, "height_mm": 16.60094836748068, "lateral_mm": 42.46154842145651}
+{"t": 1798844468.851852, "kind": "stage", "stage": "rot", "args": "rot r1 35.0 248,239 267,279 90.5 l1a", "s": 9.06, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1798844484.701744, "kind": "fs", "snap": "r1", "s": 15.85, "ok": true}
+{"t": 1798844485.7198498, "kind": "detect", "snap": "r1", "src": "seen", "why": null, "tipR": [314.0, 243.0], "disp": 108.14380621907331, "disp_ncc": 107.3003878174656, "disp_fs": 108.14380621907331, "turned_deg": 35.0, "height_mm": 13.12225232235602, "lateral_mm": 40.74180117672838}
+{"t": 1798844494.9605153, "kind": "stage", "stage": "rot", "args": "rot r2 35.0 314,243 312,288 93.7 r1", "s": 9.24, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1798844510.812379, "kind": "fs", "snap": "r2", "s": 15.85, "ok": true}
+{"t": 1798844511.1875334, "kind": "detect", "snap": "r2", "src": "seen", "why": null, "tipR": [328.0, 192.0], "disp": 108.60154811412882, "disp_ncc": 109.03592846192105, "disp_fs": 108.60154811412882, "turned_deg": 35.0, "height_mm": 13.590754257941835, "lateral_mm": 41.025778148750156}
+{"t": 1798844520.4710798, "kind": "stage", "stage": "rot", "args": "rot r3 35.0 328,192 301,227 93.3 r2", "s": 9.28, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1798844536.419291, "kind": "fs", "snap": "r3", "s": 15.95, "ok": true}
+{"t": 1798844537.5727136, "kind": "detect", "snap": "r3", "src": "seen", "why": null, "tipR": [512.0, 314.0], "disp": 99.68400914378682, "disp_ncc": 96.9933905310637, "disp_fs": 99.68400914378682, "turned_deg": 35.0, "height_mm": 3.8598424360266983, "lateral_mm": 32.652264289338454}
+{"t": 1798844537.5732315, "kind": "corrective", "what": "pad_clearance_lift", "mm": [0.47258117531306887, 1.3738293044263448, -7.86697273892818], "low_mm": -5.140157563973302}
+{"t": 1798844560.8103542, "kind": "stage", "stage": "shift", "args": "shift l4a 0.47 1.37 -7.87", "s": 23.24, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1798844580.4684074, "kind": "fs", "snap": "l4a_again", "s": 15.91, "ok": true}
+{"t": 1798844580.4684956, "kind": "corrective", "what": "retake_snapshot", "snap": "l4a_again"}
+{"t": 1798844582.4998517, "kind": "session_end", "status": "stopped", "why": "needle not seen on two snapshots (l4a_again: no needle end inside the search area) -> no motion on a predicted tip (see /home/xsun97/rl_live/full_run_1109/dev_unrecorded/auto_0101_175733/l4a_again_needle.png)", "grasped": true}

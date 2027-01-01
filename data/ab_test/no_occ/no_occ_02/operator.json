@@ -1,0 +1,13 @@
+{
+ "t": 1798844680.3669739,
+ "reached": true,
+ "needle_in_jaw": true,
+ "placed": false,
+ "unintended_contacts": null,
+ "interventions": null,
+ "slips": null,
+ "dropped": null,
+ "tip_hidden_at_end": null,
+ "excluded_reason": null,
+ "note": "ablation 2027-01-01: w/o occlusion handling (narrowed definition, trial_auto_v46_noocc2.py), calibration of 17:4x, arrival guard 4 mm / 10 deg. grasp ok, site measured on s0 (1054,579). rotation needed 155 deg, three steps done; on r3 the needle read 555 px long with the disparity 8.9 px off the carried one (probably the thread, not checked on the image) -> 'tip only 3.9 mm above the entry' -> lift 8 mm; on l4a / l4a_again no needle end inside the search area -> stopped before the move to the entry."
+}

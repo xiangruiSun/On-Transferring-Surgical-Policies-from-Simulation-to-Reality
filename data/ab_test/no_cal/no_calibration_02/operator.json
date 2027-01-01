@@ -1,0 +1,13 @@
+{
+ "t": 1798841702.7108495,
+ "reached": true,
+ "needle_in_jaw": true,
+ "placed": false,
+ "unintended_contacts": null,
+ "interventions": null,
+ "slips": null,
+ "dropped": null,
+ "tip_hidden_at_end": null,
+ "excluded_reason": null,
+ "note": "user verdict 2027-01-01 17:2x: reach and grasp success, place fail (label no_calibration 02). trial_auto_v45.py, calibration of 15:13 not redone after the psm1 suj move, arrival guard 4 mm / 10 deg. rotation ended 9.9 deg before the planned orientation; stopped before the move to the entry (needle end found, disparity not near the carried one)."
+}

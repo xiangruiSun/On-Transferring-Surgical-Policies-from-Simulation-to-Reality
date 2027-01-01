@@ -1,0 +1,30 @@
+1798844823.160 [18:07:03] == automatic trial auto_0101_180703 (grasp attempt A262); data -> /home/xsun97/rl_live/full_run_1109/dev_unrecorded/auto_0101_180703
+1798844829.038   stereo frames ok (1024, 1300, 3)
+1798844829.038 
+1798844829.038 RESULT: OK - ready
+1798844846.493 [18:07:26] background snapshot + FS done; reach + grasp ...
+1798844974.534 [18:09:32] close_lift {'jaw_after_close': -0.21293550012031875, 'jaw_after_hold': -0.2159804706907124}
+1798844974.534 [18:09:34] hold {'note': '17:2x user: needle kept in the jaw for placing (no put down / release / base)', 'jaw_rad': -0.21590965742163348, 'jaw_eff': 
+1798844974.534 == status completed | abort None | contact 1mm-step 8 | touch contact None
+1798844974.534 == jaw after close -0.21293550012031875 | grasp_check True | hold {'q': -0.2159804706907124, 'eff': -0.36646551468259714, 'eff_iqr': 0.0009729018756609031}
+1798844974.534 {'trial': 'T162', 'attempt': 'A262_Prep', 'total_s': 111.7, 'perception_s': 36.4, 'fs_wall_s': 14, 'fs_infer_s': 3.309, 'perception_other_s': 22.4, 'approach_s': 3.1, 'wrist_s': 10.8, 'template_s': 8.4, 'hover_s': 24.1, 'descend_s': 9.3, 'close_lift_check_s': 18.0, 'hold_s': 1.5, 'status': 'completed'}
+1798844974.534 frames: /home/xsun97/rl_live/sim2real_20261106/S1/F_attempts/A262_Prep/{pre_close,closed,lifted_2s}/right_rect.png
+1798844974.534 GRASPED
+1798844992.995 views: /home/xsun97/rl_live/full_run_1109/trials/../dev_unrecorded/auto_0101_180703/s0_grid_R.jpg /home/xsun97/rl_live/full_run_1109/trials/../dev_unrecorded/auto_0101_180703/s0_grid_L.jpg
+1798844994.605 [18:09:54] suturing site measured on s0 (after the grasp): sticker box u0,u1,v0,v1 = 1014,1083,502,656 | entry uv [1050.4, 577.4] cam [19.51, 0.01, 100.18] mm, normal [-0.162, -0.043, -0.986] (rms 2.13 mm, tilt from view 10 deg); virtual exit uv [1317.9, 575.
+1798844995.635 [18:09:55] held_needle on s0: no needle-like thin structure attached to the instrument -> needle_detect
+1798844997.906 [18:09:57] s0 needle points (needle_detect (reversed)): jaw side (674,197) -> tip (322,223), 423 px
+1798845013.632 needle disparities [111.2, 109.9, 108.7, 107.7, 106.9, 106.2, 105.6, 105.2, 104.9, 104.7, 104.8, 104.9]
+1798845013.632 FIXED (demo with its own calibration): grip 46.8 deg from demo, shape rms 0.73 mm, arc new 23.4 demo 21.0 mm
+1798845013.632 tip in tool frame mm: new [2.57, 10.43, 25.63] demo fixed [13.5, 7.94, 30.56] demo old [-30.09, -36.02, 50.56]
+1798845013.632 now wrist deg [33.0, -3.0, 2.3] ins 108.9 clearance -0.6 | target: orientation error 0.0 deg, wrist deg [173.8, -21.3, -7.0] ins 85.7 margins [15.0, 40.1, 85.7, 86.2, 58.7, 73.0] | path 36 steps, min clearance -2.7
+1798845013.632 STOPPED: path clearance -2.7 < 2.5
+1798845013.632 ROTATION to the best reachable placing pose: 141.3 deg about cam axis -0.4504 0.0069 0.8928 -> rot steps of <= 30 deg
+1798845013.632 [18:10:13] rotation needed 141.3 deg
+1798845013.635 [18:10:13] jaw would come to -0.1 mm above the pad in the next 35 deg -> lift 4.1 mm first
+1798845035.728 ECM delta mm [0.22, 0.7, -4.08] steps 9 ins eff0 -1.141
+1798845035.728 done; ins eff change -0.025
+1798845035.728 views: /home/xsun97/rl_live/full_run_1109/trials/../dev_unrecorded/auto_0101_180703/l1a_grid_R.jpg /home/xsun97/rl_live/full_run_1109/trials/../dev_unrecorded/auto_0101_180703/l1a_grid_L.jpg
+1798845037.809 [18:10:37] l1a: needle not seen (no needle end inside the search area) -> new snapshot
+1798845057.714 [18:10:57] STOPPED: needle not seen on two snapshots (l1a_again: no needle end inside the search area) -> no motion on a predicted tip (see /home/xsun97/rl_live/full_run_1109/dev_unrecorded/auto_0101_180703/l1a_again_needle.png)
+1798845057.714 [18:10:57] needle kept in the jaw, arm stays where it is (no automatic release); ablation run: no resume

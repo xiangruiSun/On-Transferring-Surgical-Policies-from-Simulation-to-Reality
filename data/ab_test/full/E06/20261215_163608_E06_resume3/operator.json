@@ -1,0 +1,13 @@
+{
+ "reached": null,
+ "needle_in_jaw": true,
+ "placed": true,
+ "unintended_contacts": null,
+ "interventions": null,
+ "slips": null,
+ "dropped": null,
+ "tip_hidden_at_end": false,
+ "excluded_reason": null,
+ "t": 1797370914.8379781,
+ "note": "placed = user verdict. Task E06 had assistant interventions and two tissue contacts in the earlier cases of this task (force guard stops). Orientation 59 deg short of the plan. Slips not stated."
+}

@@ -1,0 +1,55 @@
+{"t": 1797371177.6408548, "kind": "session_start", "resume": false, "attempt": "A231_Prep", "argv": [], "tail_hint": null, "release": false}
+{"t": 1797371188.9403987, "kind": "fs", "snap": "pre", "s": 3.34, "ok": true}
+{"t": 1797371319.910135, "kind": "stage", "stage": "grasp", "args": "grasp 131", "s": 130.97, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797371325.3000908, "kind": "stage", "stage": "snap", "args": "snap s0 --fs", "s": 5.39, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797371326.0056853, "kind": "detect", "snap": "s0", "src": "seen", "why": null, "tipR": [749.0, 409.0], "disp": 117.02158516593273, "disp_ncc": 117.02158516593273, "disp_fs": 115.99385306763043, "len_px": 229.20085671259474}
+{"t": 1797371342.9498124, "kind": "stage", "stage": "needle", "args": "needle s0 779,617 763,606 752,588 743,569 736,550 731,529 729,509 729,488 731,467 736,447 743,427 749,409", "s": 16.94, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797371342.9515033, "kind": "corrective", "what": "pad_clearance_lift", "mm": [0.2699748537420308, 0.20298343844730182, -2.0857622195630037], "low_mm": 1.8870653738240484}
+{"t": 1797371350.7823799, "kind": "stage", "stage": "shift", "args": "shift l1a 0.27 0.20 -2.09", "s": 7.83, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797371351.0661936, "kind": "detect", "snap": "l1a", "src": "seen", "why": null, "tipR": [779.0, 360.0], "disp": 120.02949635896982, "disp_ncc": 120.02949635896982, "disp_fs": 118.77408165298914, "turned_deg": 0.08537995023350053, "height_mm": 15.363586867928372, "lateral_mm": 18.41862920884617}
+{"t": 1797371357.836313, "kind": "stage", "stage": "rot", "args": "rot r1 12.0 779,360 750,394 84.5 l1a", "s": 6.77, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797371361.1548703, "kind": "fs", "snap": "r1", "s": 3.32, "ok": true}
+{"t": 1797371361.4625945, "kind": "detect", "snap": "r1", "src": "seen", "why": null, "tipR": [769.0, 310.0], "disp": 119.72068325413834, "disp_ncc": 121.9175766543433, "disp_fs": 119.72068325413834, "turned_deg": 12.0, "height_mm": 15.698127547984093, "lateral_mm": 18.64396203730538}
+{"t": 1797371370.2014441, "kind": "stage", "stage": "rot", "args": "rot r2 35.0 769,310 735,340 84.7 r1", "s": 8.74, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797371373.451147, "kind": "fs", "snap": "r2", "s": 3.25, "ok": true}
+{"t": 1797371373.8009095, "kind": "detect", "snap": "r2", "src": "adjudicated", "why": "NCC and FS tip disparity differ by 11.7 px", "tipR": [750.0, 195.0], "disp": 122.1852061961858, "disp_ncc": 133.9304618149279, "disp_fs": 122.1852061961858, "turned_deg": 35.0, "height_mm": 18.50793224910267, "lateral_mm": 19.647708031644825}
+{"t": 1797371380.7996197, "kind": "stage", "stage": "rot", "args": "rot r3 12.0 750,195 706,205 83.0 r2", "s": 7.0, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797371384.08336, "kind": "fs", "snap": "r3", "s": 3.28, "ok": true}
+{"t": 1797371384.4899387, "kind": "detect", "snap": "r3", "src": "seen", "why": null, "tipR": [741.0, 154.0], "disp": 123.11257596796828, "disp_ncc": 119.43949753503966, "disp_fs": 123.11257596796828, "turned_deg": 12.0, "height_mm": 19.50635957983678, "lateral_mm": 20.12389707361939}
+{"t": 1797371391.2006252, "kind": "stage", "stage": "rot", "args": "rot r4 12.0 741,154 697,152 82.3 r3", "s": 6.7, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797371394.5159142, "kind": "fs", "snap": "r4", "s": 3.32, "ok": true}
+{"t": 1797371394.847331, "kind": "detect", "snap": "r4", "src": "adjudicated", "why": "NCC and FS tip disparity differ by -14.6 px", "tipR": [736.0, 101.0], "disp": 125.49750138770234, "disp_ncc": 110.85677921316412, "disp_fs": 125.49750138770234, "turned_deg": 12.0, "height_mm": 21.487062536252136, "lateral_mm": 20.793151372404377}
+{"t": 1797371394.8474293, "kind": "corrective", "what": "view_shift", "mm": [0.0, -8.0, 0]}
+{"t": 1797371397.091531, "kind": "stage", "stage": "shift", "args": "shift v5a 0.00 -8.00 0.00", "s": 2.24, "rc": 1, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797371397.0926778, "kind": "corrective", "what": "shift_effort_retry", "effort": 0.927, "clearance_mm": 25.260585474613155}
+{"t": 1797371407.3417115, "kind": "stage", "stage": "shift", "args": "shift v5a 0.00 -7.20 0.00", "s": 10.25, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797371407.7100093, "kind": "detect", "snap": "v5a", "src": "adjudicated", "why": "NCC and FS tip disparity differ by -5.7 px", "tipR": [741.0, 324.0], "disp": 125.19774916180062, "disp_ncc": 119.47016488756269, "disp_fs": 125.19774916180062, "turned_deg": 0.21835904648287296, "height_mm": 18.916583994260748, "lateral_mm": 16.520486145453447}
+{"t": 1797371414.3647811, "kind": "stage", "stage": "rot", "args": "rot r5 12.0 741,324 697,316 81.0 v5a", "s": 6.65, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797371417.6534395, "kind": "fs", "snap": "r5", "s": 3.29, "ok": true}
+{"t": 1797371417.95742, "kind": "detect", "snap": "r5", "src": "adjudicated", "why": "NCC and FS tip disparity differ by -8.7 px", "tipR": [743.0, 256.0], "disp": 127.01027578339144, "disp_ncc": 118.29415797432333, "disp_fs": 127.01027578339144, "turned_deg": 12.0, "height_mm": 20.72202751028311, "lateral_mm": 17.28294418523436}
+{"t": 1797371425.044158, "kind": "stage", "stage": "rot", "args": "rot r6 12.0 743,256 703,237 79.8 r5", "s": 7.08, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797371428.3363051, "kind": "fs", "snap": "r6", "s": 3.29, "ok": true}
+{"t": 1797371428.6805398, "kind": "detect", "snap": "r6", "src": "adjudicated", "why": "NCC and FS tip disparity differ by -7.5 px", "tipR": [736.0, 213.0], "disp": 128.4241237572512, "disp_ncc": 120.94576602740814, "disp_fs": 128.4241237572512, "turned_deg": 12.0, "height_mm": 21.968066663698885, "lateral_mm": 17.542702032279013}
+{"t": 1797371435.625631, "kind": "stage", "stage": "rot", "args": "rot r7 12.0 736,213 703,184 78.9 r6", "s": 6.94, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797371438.8978481, "kind": "fs", "snap": "r7", "s": 3.27, "ok": true}
+{"t": 1797371445.8402386, "kind": "fs", "snap": "r7_again", "s": 3.3, "ok": true}
+{"t": 1797371445.8403225, "kind": "corrective", "what": "retake_snapshot", "snap": "r7_again"}
+{"t": 1797371447.8549407, "kind": "corrective", "what": "turn_back_hidden_tip", "deg": -12.0, "left_deg": 17.836425463147137}
+{"t": 1797371454.8136792, "kind": "stage", "stage": "rot", "args": "rot b7a -12.0 736,213 703,184 78.9 r6", "s": 6.96, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797371458.1052856, "kind": "fs", "snap": "b7a", "s": 3.29, "ok": true}
+{"t": 1797371458.4185433, "kind": "detect", "snap": "b7a", "src": "adjudicated", "why": "NCC and FS tip disparity differ by -5.6 px", "tipR": [686.0, 254.0], "disp": 131.1658577138148, "disp_ncc": 125.54371566497142, "disp_fs": 131.1658577138148, "turned_deg": 24.0, "height_mm": 22.937305680128645, "lateral_mm": 14.538291909427707}
+{"t": 1797371458.4186008, "kind": "rotation_end", "left_deg": 17.836425463147137}
+{"t": 1797371470.0749886, "kind": "stage", "stage": "down", "args": "down rc1 15.0 686,254 555,256", "s": 11.66, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797371473.430761, "kind": "fs", "snap": "rc1", "s": 3.36, "ok": true}
+{"t": 1797371474.7312026, "kind": "detect", "snap": "rc1", "src": "adjudicated", "tipR": [365.0, 461.0], "disp": 120.80853281823529, "disp_ncc": 114.37471036883296, "disp_fs": 120.80853281823529}
+{"t": 1797371474.73131, "kind": "place_height", "h_cmd": 15.0, "height_mm": 13.654915165501208, "lateral_mm": 0.7822005883707447, "predicted": false}
+{"t": 1797371482.980066, "kind": "stage", "stage": "down", "args": "down c8 8.0 365,461 244,463", "s": 8.25, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797371486.280012, "kind": "fs", "snap": "c8", "s": 3.3, "ok": true}
+{"t": 1797371486.5655375, "kind": "detect", "snap": "c8", "src": "adjudicated", "tipR": [403.0, 489.0], "disp": 111.34691840147394, "disp_ncc": 100.06775054666032, "disp_fs": 111.34691840147394}
+{"t": 1797371486.5656335, "kind": "place_height", "h_cmd": 8.0, "height_mm": 6.566470182706332, "lateral_mm": 0.6387214260019328, "predicted": false}
+{"t": 1797371493.199454, "kind": "stage", "stage": "down", "args": "down c35 3.5 403,489 292,491", "s": 6.63, "rc": 0, "sent": true, "dry_pass": true, "settle_fail": false, "ik_margin": false}
+{"t": 1797371496.4963417, "kind": "fs", "snap": "c35", "s": 3.3, "ok": true}
+{"t": 1797371496.840661, "kind": "detect", "snap": "c35", "src": "adjudicated", "tipR": [385.0, 506.0], "disp": 109.16782222566216, "disp_ncc": 97.60052450992796, "disp_fs": 109.16782222566216}
+{"t": 1797371496.840767, "kind": "place_height", "h_cmd": 3.5, "height_mm": 4.551394234525655, "lateral_mm": 0.7987236660185905, "predicted": false}
+{"t": 1797371497.7017899, "kind": "stage", "stage": "metric", "args": "metric 385,506 276,508", "s": 0.86, "rc": 0, "sent": false, "dry_pass": false, "settle_fail": false, "ik_margin": false}
+{"t": 1797371497.7022796, "kind": "session_end", "status": "finished", "success": true, "verdict": "SUCCESS", "height_mm": 4.551394234525655, "lateral_mm": 0.7987236660185905, "predicted": false}

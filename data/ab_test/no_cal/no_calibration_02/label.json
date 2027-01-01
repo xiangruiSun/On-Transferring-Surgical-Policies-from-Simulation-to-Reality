@@ -1,0 +1,5 @@
+{
+ "label": "no_calibration 02",
+ "written": "2027-01-01T17:08:36",
+ "note": "label given by the user 2027-01-01 17:0x. Actual conditions: program trial_auto_v45.py (full V4.4 + V5 held-needle detector); the hand-eye calibration of 2027-01-01 15:13 was NOT redone after the PSM1 SUJ was moved 36.7 mm / 15 deg (only the SUJ reference in calibration_tcp.json replaced; tool 1.9 mm off at the base); arrival guard lifted to 4 mm / 10 deg. This is not the 'no_calib' condition of ablation_trial.sh (nominal calibration files)."
+}
