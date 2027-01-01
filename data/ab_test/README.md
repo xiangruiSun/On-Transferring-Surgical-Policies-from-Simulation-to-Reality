@@ -44,3 +44,5 @@
 | time.recording_s | 486.6 / 568.9 / 429.6  → 495.03 ± 70.03 (n=3) | 282.4 / 333 / 238.2  → 284.53 ± 47.44 (n=3) | - / 323.8 / 328.1  → 325.95 ± 3.04 (n=2) |
 | time.tool_moving_s | 47.2 / 49.6 / 48.1  → 48.30 ± 1.21 (n=3) | 30.2 / 38.3 / 26  → 31.50 ± 6.25 (n=3) | - / 45.6 / 45.3  → 45.45 ± 0.21 (n=2) |
 | failure stage | place / place / place | place / place / place | None / None / None |
+
+The ROS 2 bag files (`.mcap`) are kept in a [OneDrive folder](https://livejohnshopkins-my.sharepoint.com/:f:/g/personal/xsun97_jh_edu/IgCDmuztm2ZeTq7-RNNbgY1hAb2_DYxaV8vw6SQj7MH597I?e=8QQQ3N) as `ab_test_bags_no_cal.zip`, `ab_test_bags_no_occ.zip`, and `ab_test_bags_full.zip`. Each archive unpacks to the folder layout used here (`no_cal/`, `no_occ/`, `full/`, then `<trial>/bag/`).
